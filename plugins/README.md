@@ -28,6 +28,7 @@ Living catalog started December 29, 2026. Includes native Ableton Live devices, 
 | Westend | Serum | Familiar lead presets and sound design |
 | Westend | Infiltrator (Devious Machines) | Creative multi-effects; user-confirmed usage, exact version, application and settings pending verification |
 | Westend | ValhallaRoom (Valhalla DSP) | Reverb; user-reported usage, exact algorithm/track/settings pending verification |
+| Westend | EchoBoy (Soundtoys) | Delay; user reports preference for “Galaxy” preset; exact preset name/location and settings pending verification |
 | Westend | Endless Smile (Dada Life / Tailored Noise) | Build-up/transition effect; user-reported usage, exact mode/track/settings pending verification |
 | Westend | Arturia Acid V | TB-303-style acid bass synthesis; user-reported usage, precise application pending verification |
 | Westend | LFO Tool / Kickstart (Kickstart 2 per later user observation) | Volume shaping and sidechain ducking on different channels |
