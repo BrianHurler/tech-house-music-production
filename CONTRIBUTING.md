@@ -6,6 +6,8 @@ For a technical experiment, note the date, problem, device or sample, starting p
 
 For an artist study, include the source link when known, identify which points come from the artist versus our interpretation, and paraphrase the teaching. Avoid exact music notation, arrangements of released tracks, copyrighted audio, or unofficial downloads. Treat authorized project files as learning materials subject to their license.
 
+For plugins and production tools, maintain the [plugin catalog](plugins/README.md): explain the function, distinguish native devices from third-party plugins and libraries, link evidence of artist usage, and separate observations from recommendations and purchases.
+
 For research on tools, prices, venues, social platforms, or label policies, add the date and source. Recheck before spending money or relying on a claim. Existing discussions may be useful but are not independently verified data.
 
 Public repository: publish educational observations and creative direction; do not add sensitive personal context, identities of private collaborators, sample assets, or drafts of confidential business communications.

@@ -1,0 +1,49 @@
+# Plugin and production-tool reference
+
+Living catalog started December 29, 2026. Includes native Ableton Live devices, third-party plugins, Max for Live devices, and adjacent sample tools (clearly labeled).
+
+## Browse by purpose
+
+| Category | Reference |
+|---|---|
+| Synthesis and MIDI | [Synths, samplers and pattern generators](instruments-midi.md) |
+| Mixing and sound design | [Audio effects, ducking, vocal processing and analysis](audio-effects.md) |
+| Mastering | [Master-bus tools and Max Styler's observed chain](mastering.md) |
+| Samples and presets | [Libraries and sourcing tools](sample-tools.md) |
+
+## Artist usage at a glance
+
+| Artist | Tool | Purpose in the studied session |
+|---|---|---|
+| John Summit | Ableton Operator | Saw-based bass with a low-pass filter and envelope modulation |
+| John Summit | Ableton Compressor / Drum Buss | Kick-triggered bass ducking / drum processing |
+| Westend | SPAN | Inspect kick spectrum and tuning |
+| Westend | STING!64 + Sylenth1 | Generate MIDI bass patterns; play them through a prebuilt synth rack |
+| Westend | Tuner / Utility | Pitch checking and mono management in the bass workflow |
+| Westend | Serum | Familiar lead presets and sound design |
+| Westend | LFO Tool / Kickstart | Volume shaping and ducking on different channels |
+| Max Styler | SH-101 plugin + STING!64 | Synth and MIDI pattern generation; cutoff automation visible |
+| Max Styler | Ableton Compressor | External kick-sidechain routing |
+| Max Styler | UAD Dangerous EQ, Sonnox Oxford Inflator, Pultec EQ, UAD Precision Maximizer | His stated master chain |
+
+Evidence: [John Summit](../artist-studies/john-summit.md), [Westend](../artist-studies/westend.md), [Max Styler](../artist-studies/max-styler.md). Artist usage here means shown, described, or visible in a particular tutorial or screenshot previously discussed, not that the artist always uses that tool or endorses it. Exact SH-101 and Pultec variants and the Max Styler video URL remain unverified. No artist attribution is inferred solely from popularity.
+
+## Learning and purchasing priorities
+
+1. **Learn now:** Live's Operator, Wavetable, Simpler, EQ Eight, Compressor, Utility, Spectrum, Tuner, Drum Buss, Saturator, and time-based effects. Device availability depends on the Live version/edition.
+2. **Try when useful:** free SPAN; STING!64 if compatible with our setup. A pattern generator is an aid to auditioning and editing original MIDI, not a substitute for choosing notes and sounds.
+3. **Compare before buying:** Serum, Sylenth1, SH-101 emulations, LFO Tool, Kickstart, and vocal processors. Buy only when a particular workflow or tone is hard to achieve with existing tools.
+4. **Later:** specialized mastering tools, after repeatable mix quality and loudness-matched comparisons.
+
+Prices are deliberately not frozen in this reference. Verify edition, platform, licensing, version, and current vendor pricing before purchasing.
+
+## How to maintain an entry
+
+For each new tool record:
+- Exact name, vendor, type (native device, plugin, Max for Live, or other), and category.
+- What it does in plain English; where it belongs in a signal chain.
+- Documented artist usage, source link or local artist-study link, and what the evidence actually shows. Mark unknowns explicitly.
+- A stock alternative or competing tool and its limitations.
+- Our status: discussed, installed (only if confirmed), testing, or adopted; add dated observations and useful settings from original tests.
+
+Do not confuse artist settings with universal recommendations. Keep descriptions concise, cross-link technique notes, and avoid redistributing sample assets or proprietary sessions.

@@ -1,0 +1,44 @@
+# Audio effects, ducking and analysis
+
+All tools below have been discussed as part of the Ableton learning workflow. Unless otherwise marked, the listed devices are native Ableton tools. Named artist evidence refers only to our existing tutorial studies.
+
+## EQ, dynamics and tone
+
+| Tool | What it does | Common use | Documented artist use |
+|---|---|---|---|
+| EQ Eight | Adjusts selected regions of the frequency spectrum. | Remove troublesome resonance, balance a clap or vocal, create space around a bass. | Specific EQ Eight attribution not confirmed; [John Summit](../artist-studies/john-summit.md) discusses EQ/filtering generally. |
+| Auto Filter | Frequency-selective filtering with modulation/automation. | Low-pass a bass, high-pass during a build, animate brightness. | None documented specifically. |
+| Compressor | Reduces level dynamically; external sidechain lets another track control the gain reduction. | Duck bass under the kick or control uneven dynamics. | [Max Styler](../artist-studies/max-styler.md): stock Compressor with kick sidechain visible. [John Summit](../artist-studies/john-summit.md): sidechain compression demonstrated. |
+| Glue Compressor | Bus-style dynamics processing. | Gently unify drum or instrument groups. | None documented. |
+| Drum Buss | Combines drum-oriented tone, transient, dynamics and saturation controls. | Add body or impact to grouped percussion. | [John Summit](../artist-studies/john-summit.md): drum processing. |
+| Saturator | Adds nonlinear distortion and harmonics. | Help bass translate beyond sub-heavy speakers; add texture or fullness. | None documented specifically. |
+| Erosion | Adds selected noise or sine-modulated texture. | Add grit or air to percussion and synths. | None documented. |
+| Utility | Gain, phase/stereo and width management. | Gain-match processing, mono-check, manage bass layers. | [Westend](../artist-studies/westend.md): mono utility in his bass rack. |
+| LFO Tool (Xfer Records) | Third-party volume/filter modulation with editable LFO shapes. | Precision bass ducking shaped around the kick's duration. | [Westend](../artist-studies/westend.md): bass volume shaping. |
+| Kickstart (Cableguys / Nicky Romero) | Third-party rhythmic volume shaping plugin. | Quickly create kick-like ducking for sustained layers or FX. | [Westend](../artist-studies/westend.md): some sustained/FX channels. |
+
+Stock Compressor is a practical alternative to dedicated ducking tools, but a detector-driven compressor is not identical to a fixed volume curve. Check trigger availability, groove timing, and what happens when the kick stops. See [sidechaining and mixing](../mixing-mastering/mixing.md).
+
+## Vocal and spatial effects
+
+| Tool | What it does | Common use | Artist usage / evidence |
+|---|---|---|---|
+| Auto Shift | Real-time pitch correction and vocal pitch/formant processing. | Creative or corrective vocal treatment when compatible with the Live edition/version. | None documented. |
+| Auto-Tune (Antares) | Third-party pitch-correction product family. | Correct or stylize sung notes; choose the appropriate product/mode for formant controls. | None documented; discussed as a possible class of vocal tool, not a selected purchase. |
+| Delay / Echo | Repeats a signal with controllable timing, feedback and tone. | Slap, rhythmic vocal throws, one-word repeats and fading tails. | [Westend](../artist-studies/westend.md): parallel short and long delays; exact device names not established. |
+| Reverb / Hybrid Reverb | Simulates reflected space and a decay tail. | Depth and atmosphere; use returns to preserve a focused dry transient. | [Westend](../artist-studies/westend.md): reverb in parallel vocal effects; exact device not established. |
+| Chorus-Ensemble | Modulated delay-based thickening and stereo movement. | Wider supporting textures. | None documented. |
+| Auto Pan | Automates amplitude/panning movement. | Rhythmic stereo motion or tremolo-style modulation. | None documented. |
+| Flanger | Modulated short-delay comb filtering. | Moving texture, often better blended with a dry vocal. | [Westend](../artist-studies/westend.md): flanging in a parallel rack; exact plugin not established. |
+
+For a dramatic wet vocal, use an echo/reverb return or effect rack rather than sacrificing all direct clarity. Formant adjustment changes perceived vocal timbre and differs from pitch transposition. See [vocal production](../vocals/vocal-production.md).
+
+## Metering and analysis
+
+| Tool | What it does | Common use | Artist usage |
+|---|---|---|---|
+| Spectrum (Ableton) | FFT frequency-spectrum display. | Compare low-end balance, see harmonics and diagnose potential resonances. | None documented specifically. |
+| Tuner (Ableton) | Estimates pitch in sufficiently tonal audio. | Check synth note or pitched percussion; kick transients do not always have a stable pitch. | [Westend](../artist-studies/westend.md): bass rack. |
+| [SPAN](https://www.voxengo.com/product/span/) (Voxengo) | Third-party free spectrum analyzer. | Inspect kick/sub frequency content and broad mix balance. | [Westend](../artist-studies/westend.md): kick tuning inspection. |
+
+A spectrum display is evidence about frequency content, not a verdict on sound quality. Use ears, matched levels, and the full groove. Stock first; external purchases must solve a specific problem.
