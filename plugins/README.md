@@ -2,6 +2,10 @@
 
 Living catalog started December 29, 2026. Includes native Ableton Live devices, third-party plugins, Max for Live devices, and adjacent sample tools (clearly labeled).
 
+## Start with our priorities
+
+[**Full living plugin ranking**](priority-ranking.md) — every cataloged plugin and native device, ordered by importance to our current production goals. Each addition must be inserted into the appropriate rank and the rest renumbered in the same update.
+
 ## Browse by purpose
 
 | Category | Reference |
@@ -32,12 +36,7 @@ Evidence: [John Summit](../artist-studies/john-summit.md), [Westend](../artist-s
 
 ## Learning and purchasing priorities
 
-1. **Learn now:** Live's Operator, Wavetable, Simpler, EQ Eight, Compressor, Utility, Spectrum, Tuner, Drum Buss, Saturator, and time-based effects. Device availability depends on the Live version/edition.
-2. **Try when useful:** free SPAN; STING!64 if compatible with our setup. A pattern generator is an aid to auditioning and editing original MIDI, not a substitute for choosing notes and sounds.
-3. **Compare before buying:** Serum, Sylenth1, SH-101 emulations, Acid V, LFO Tool, Kickstart 2, Snapback, and vocal processors. Buy only when a particular workflow or tone is hard to achieve with existing tools.
-4. **Later:** specialized mastering tools, after repeatable mix quality and loudness-matched comparisons.
-
-Prices are deliberately not frozen in this reference. Verify edition, platform, licensing, version, and current vendor pricing before purchasing.
+The [living priority ranking](priority-ranking.md) is the authoritative learning order and trial shortlist. Prefer building transferable skills with native tools; buy external tools only when they solve an identified problem. Verify edition, platform, licensing, version, and current pricing before purchasing.
 
 ## How to maintain an entry
 
@@ -47,5 +46,6 @@ For each new tool record:
 - Documented artist usage, source link or local artist-study link, and what the evidence actually shows. Mark unknowns explicitly.
 - A stock alternative or competing tool and its limitations.
 - Our status: discussed, installed (only if confirmed), testing, or adopted; add dated observations and useful settings from original tests.
+- Insert the tool into the [priority ranking](priority-ranking.md) at the best-fit position, shifting and renumbering lower ranks in the same change.
 
 Do not confuse artist settings with universal recommendations. Keep descriptions concise, cross-link technique notes, and avoid redistributing sample assets or proprietary sessions.

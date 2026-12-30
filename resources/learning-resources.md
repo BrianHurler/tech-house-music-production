@@ -32,11 +32,7 @@ Other sources worth checking: [Scraps Audio](https://scrapsaudio.com/collections
 
 ## Plugin learning priorities
 
-1. Learn stock EQ Eight, Spectrum, Utility, Compressor, Drum Buss, Saturator, Auto Filter, Simpler, Operator and Wavetable.
-2. [Voxengo SPAN](https://www.voxengo.com/product/span/) for free spectral analysis if desired.
-3. STING!64 / STING for MIDI generation; version, price, download source and Max for Live compatibility should be verified before installing.
-4. Serum, Sylenth1, SH-101 emulations, Kickstart and LFO Tool are potential purchases when a clear specific need exists, not necessary to begin. Recheck vendor pricing and compatibility.
-5. Study authorized projects before buying expensive plugins; missing plugins can reduce editability even if audio stems are provided.
+See the [living plugin priority ranking](../plugins/priority-ranking.md) for the current order of learning and trial priorities, including native tools and third-party options. Check edition/version compatibility and current prices before installing or purchasing. Study authorized projects before buying expensive plugins; missing plugins can reduce editability even if audio stems are provided.
 
 ## Project-study protocol
 

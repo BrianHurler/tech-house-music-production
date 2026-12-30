@@ -19,7 +19,7 @@ A living knowledge base for learning electronic music production, DJing, and bui
 | Drums | [Kick selection and tuning](drums/kicks.md), [Claps, snares and percussion](drums/percussion.md) |
 | Bass | [Bass sound design and troubleshooting](bass/sound-design.md) |
 | Ableton | [Workflow and stock device reference](ableton/workflow.md) |
-| Plugins and tools | [Plugin reference, purposes and documented artist usage](plugins/README.md) |
+| Plugins and tools | [Priority ranking](plugins/priority-ranking.md), [Plugin reference and documented artist usage](plugins/README.md) |
 | Vocals | [Vocal sourcing and processing](vocals/vocal-production.md) |
 | Mixing | [Mixing, sidechain and mastering](mixing-mastering/mixing.md) |
 | Arrangement | [Energy, transitions and arrangement](arrangement/energy-and-transitions.md) |
