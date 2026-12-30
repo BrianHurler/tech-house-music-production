@@ -24,6 +24,7 @@ Living catalog started December 29, 2026. Includes native Ableton Live devices, 
 | Westend | SPAN | Inspect kick spectrum and tuning |
 | Westend | Snapback (Cableguys / BT) | Drum layering; user reported usage, exact demonstration pending verification |
 | Westend | STING!64 + Sylenth1 | Generate MIDI bass patterns; play them through a prebuilt synth rack |
+| Westend | MIDI GROOVR v1 (CRACKD Records) | MIDI groove generation; user-reported usage; exact track, settings and tutorial unverified |
 | Westend | Tuner / Utility | Pitch checking and mono management in the bass workflow |
 | Westend | Serum | Familiar lead presets and sound design |
 | Westend | Infiltrator (Devious Machines) | Creative multi-effects; user-confirmed usage, exact version, application and settings pending verification |

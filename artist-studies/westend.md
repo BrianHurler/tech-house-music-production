@@ -55,3 +55,5 @@ Westend also uses Infiltrator (Devious Machines), per the user's subsequent conf
 Westend also uses ValhallaRoom (Valhalla DSP) and Endless Smile (Dada Life / Tailored Noise), per the user's additional observations (December 29, 2026). The exact demonstrated settings and routing remain unverified. See the [effects catalog](../plugins/audio-effects.md) for reverb and build-up use cases, and the [shopping ranking](../plugins/priority-ranking.md) for dated prices and our acquisition priorities.
 
 Westend also uses Soundtoys EchoBoy and likes the preset identified by the user as “Galaxy” (December 29, 2026 observation). The exact preset spelling/location, tutorial, track, timing and other parameters remain unverified. See the [EchoBoy effects entry](../plugins/audio-effects.md#echoboy-vintage-flavored-rhythmic-delay) and [shopping ranking](../plugins/priority-ranking.md).
+
+Westend also uses CRACKD Records MIDI GROOVR v1, per the user's observation (December 29, 2026). Exact session, track and settings have not been verified. See the [MIDI tools reference](../plugins/instruments-midi.md#midi-groovr-v1-rhythmic-midi-inspiration) for the device and demo details.
