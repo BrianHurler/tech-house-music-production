@@ -52,10 +52,24 @@ This is not just EQ or a transient shaper: it introduces additional audio. It is
 | Auto-Tune (Antares) | Third-party pitch-correction product family. | Correct or stylize sung notes; choose the appropriate product/mode for formant controls. | None documented; discussed as a possible class of vocal tool, not a selected purchase. |
 | Delay / Echo | Repeats a signal with controllable timing, feedback and tone. | Slap, rhythmic vocal throws, one-word repeats and fading tails. | [Westend](../artist-studies/westend.md): parallel short and long delays; exact device names not established. |
 | Reverb / Hybrid Reverb | Simulates reflected space and a decay tail. | Depth and atmosphere; use returns to preserve a focused dry transient. | [Westend](../artist-studies/westend.md): reverb in parallel vocal effects; exact device not established. |
+| ValhallaRoom (Valhalla DSP) | Third-party true-stereo algorithmic reverb; ranges from small rooms to spacious, darker or modulated tails. | Create natural drum depth, atmospheric vocals and synth space; control early/late balance, decay and mix. | [Westend](../artist-studies/westend.md): user-reported usage (Dec 29, 2026); exact patch, track and settings unverified. |
 | Chorus-Ensemble | Modulated delay-based thickening and stereo movement. | Wider supporting textures. | None documented. |
 | Auto Pan | Automates amplitude/panning movement. | Rhythmic stereo motion or tremolo-style modulation. | None documented. |
 | Flanger | Modulated short-delay comb filtering. | Moving texture, often better blended with a dry vocal. | [Westend](../artist-studies/westend.md): flanging in a parallel rack; exact plugin not established. |
+| [Endless Smile](https://tailorednoise-downloads.com/DadaLifePurchase.php) (Dada Life / Tailored Noise) | Third-party macro multi-effect with one intensity control and preconfigured build-up chains. | Automate musical tension and transition motion with combinations of filtering, delay, reverb, distortion and modulation. | [Westend](../artist-studies/westend.md): user-reported usage (Dec 29, 2026); exact mode, track and settings unverified. |
 | [Infiltrator 2](https://deviousmachines.com/product/infiltrator/) (Devious Machines) | Third-party sequenced multi-effects processor combining filters, distortion, pitch, rhythmic modulation, delay, reverb and spectral effects. | Rapidly design animated synth layers, effect throws, fills and transitions without many separate devices. | [Westend](../artist-studies/westend.md): user-confirmed usage (Dec 29, 2026); exact version, tutorial and settings pending verification. |
+
+### ValhallaRoom: controlled space and darker reverb tails
+
+[Product description and price listing](https://www.kvraudio.com/product/valhallaroom-by-valhalla-dsp/details) and [price tracker](https://plugin.watch/products/valhalla-dsp/valhalla-room) (retrieved December 29, 2026); the direct vendor page was not accessible during price research. ValhallaRoom creates spatial reflections and decays with different algorithmic room/ambience modes. It is more focused on reverb than broad multi-effects tools.
+
+**Our test:** use one original clap or snare and a short room send, high-pass unnecessary reverb low end, and compare the tail with stock Reverb or Hybrid Reverb at matched levels. Then audition a darker, longer vocal or synth send, maintaining a clear dry transient. Do not assume Westend uses these illustrative settings. Status: discussed, not confirmed purchased or tested.
+
+### Endless Smile: one-knob build-up effects
+
+[Purchase page](https://tailorednoise-downloads.com/DadaLifePurchase.php) and [product description](https://www.kvraudio.com/product/endless-smile-by-dada-life) (retrieved December 29, 2026). Endless Smile combines several effects into preset intensity curves; turning the control changes musical tension and texture. A common experimental use is to automate its intensity up before a transition and back down when the next section arrives.
+
+**Our test:** add it to an original supporting synth or FX group, automate a small rise across a build, reset the control on the next section, and check the impact and intelligibility against a stock Audio Effect Rack with filter, delay and reverb macros. Avoid indiscriminately washing out the kick/sub, and do not assume every transition needs this effect. It overlaps with Infiltrator in creative workflow but is more purpose-built for rapid build-ups. Status: discussed, not confirmed purchased or tested.
 
 ### Infiltrator 2: evolving creative multi-effects
 
