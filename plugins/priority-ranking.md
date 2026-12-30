@@ -1,98 +1,62 @@
-# Production plugin priority ranking
+# External plugin shopping ranking
 
-**Living ranking — updated December 29, 2026.** One ordered list for all 37 currently cataloged audio/MIDI plugins and native Live devices. A lower rank number means higher priority for *our current production goals*, not greater industry popularity, absolute quality, or evidence of purchase.
+**Living shopping ranking — updated December 29, 2026.** All 14 non-native plugins/device families currently in the catalog, ranked by incremental value to our production goals. The native Ableton devices remain in the [full plugin reference](README.md) and are deliberately excluded from this shopping list. Free third-party tools and independently acquired Max for Live devices are eligible, but clearly marked; they do not count as paid purchases.
 
-## Our goals and ranking method
+## Ranking method
 
-We are learning to make original dark, bouncy, club-ready tech house, with especially strong kick–bass interaction, smooth plucky bass, natural punchy drums, restrained atmosphere, and memorable vocal hooks. The immediate bottleneck is reliable sound selection, sound design and mixing rather than a premium mastering chain.
+Our goal is original dark, bouncy, club-ready tech house with excellent kick–bass interaction, smooth plucky bass, natural punchy drums, restrained atmosphere and memorable hooks. The current bottleneck is reliable source sound, sound design and mixing rather than mastering.
 
-Rank each tool qualitatively by:
+Rank potential acquisitions by how directly they solve a current production problem, frequency of use, incremental benefit over Ableton's existing tools, cost/effort and evidence from our own tests and documented artist workflows. A rank is a shopping priority, not an absolute judgment of quality or an urgent instruction to buy. A well-known user's endorsement alone does not elevate a tool. Verify current price, compatibility, edition/version requirements and license before purchase. Ownership is not confirmed for any external tool unless explicitly recorded.
 
-1. **Sound impact:** how directly it helps our target kick, bass, drum or overall sonic character.
-2. **Frequency of use:** whether it helps across almost every track or only with an occasional specialized sound.
-3. **Current bottleneck:** whether it solves a problem we are actually encountering or likely to encounter soon.
-4. **Incremental value and accessibility:** whether it brings a new workflow or capability beyond our existing stock tools, at reasonable effort/cost.
-5. **Evidence:** lessons from artist studies and our own original tests; artist usage alone is not a priority signal.
+## Highest priority to acquire or try (1–4)
 
-This is an editorial learning and workflow priority, not a scored scientific comparison, universal shopping list, or required signal chain. Rank alternative tools separately because the first one may cover most of the need; do not assume we need to own every alternative. Native device availability depends on Ableton edition/version. We have not confirmed ownership of the discussed external plugins.
+| Rank | Plugin | Acquisition priority | Why it matters to our goals | What we can already try in Ableton / caveats |
+|---:|---|---|---|---|
+| 1 | Kickstart 2 | Trial first | Quick, repeatable kick–bass ducking with controllable timing and depth; first paid external trial to consider. | Compressor for detector-driven ducking; manual volume automation for curves. |
+| 2 | Snapback | Trial next | Specifically addresses softer hat attacks, fuller snares, clap texture and natural drum movement. | Manually layer samples around each hit using audio tracks/Simpler. |
+| 3 | SPAN | Free download | A useful spectrum-analysis alternative for Westend-style kick tuning; overlaps Spectrum. | Spectrum. |
+| 4 | STING!64 / STING | Check compatibility | Generate original MIDI ideas quickly, then reshape them; especially relevant to bass grooves. | Hand-author MIDI; verify Max for Live/version requirements. |
 
-## Tier A — Core: learn/use first (1–12)
+## Sound palette and alternative workflow (5–9)
 
-| Rank | Tool | Type | Why it matters to our goals |
-|---:|---|---|---|
-| 1 | Operator | Native | Core bass tone: learn simple subs, harmonics, filters and short plucky envelopes. |
-| 2 | EQ Eight | Native | Shape almost every element; remove masking and unwanted resonance without losing the kick or bass fundamental. |
-| 3 | Simpler | Native | Audition and shape great drum one-shots, percussion and vocal chops; central to sample-first production. |
-| 4 | Compressor | Native | Learn kick-triggered ducking and level control; reliable general-purpose tool and baseline for other ducking methods. |
-| 5 | Utility | Native | Gain-match, manage stereo width and keep the kick and deep bass stable; indispensable diagnostic habits. |
-| 6 | Kickstart 2 | Third-party | Quick, repeatable kick–bass ducking with controllable timing and depth; first paid external trial to consider. |
-| 7 | Wavetable | Native | Versatile bass and synth design; directly relevant to improving our existing bass patch. |
-| 8 | Drum Buss | Native | Develop cohesive, punchy, textured percussion without adding unnecessary layers. |
-| 9 | Snapback | Third-party | Specifically addresses softer hat attacks, fuller snares, clap texture and natural drum movement. |
-| 10 | Saturator | Native | Add controlled harmonics and warmth so bass and percussion translate on different speakers. |
-| 11 | Auto Filter | Native | Animate cutoff, create contrast between sections and control frequency content during builds. |
-| 12 | Spectrum | Native | Check kick/sub balance, harmonics and resonances without buying anything. |
+| Rank | Plugin | Acquisition priority | Why it matters to our goals | What we can already try in Ableton / caveats |
+|---:|---|---|---|---|
+| 5 | Sylenth1 | Compare synths | Promising compact, warm virtual-analog bass palette; test against current synths before buying. | Operator, Drift or Wavetable; compare tones before buying. |
+| 6 | Serum | Compare synths | Broad synth and preset ecosystem for expressive bass and leads; overlaps Wavetable, so not a required purchase now. | Wavetable; useful if particular Serum presets/workflow justify it. |
+| 7 | SH-101 emulation | Compare synths | Monophonic analog-inspired bass and lead character, useful for the darker sound; exact product unverified. | Drift or Operator; exact SH-101 plugin developer/version unverified. |
+| 8 | Acid V | Specific character | Strong candidate for signature acid textures, slides and cutoff sweeps; valuable when a track needs that specific character. | A resonant mono synth with glide and cutoff automation. |
+| 9 | LFO Tool | Alternative to #1 | Detailed volume shaping and modulation; useful after comparing Kickstart 2 and stock compression, not necessarily in addition. | Kickstart 2 or Compressor for basic ducking; avoid duplicate purchases unless deeper modulation is useful. |
 
-## Tier B — High-value next steps and targeted experiments (13–24)
+## Conditional and deferred purchases (10–14)
 
-| Rank | Tool | Type | Why it matters to our goals |
-|---:|---|---|---|
-| 13 | Tuner | Native | Check tonal samples and synth notes; combine with listening rather than forcing a kick's unstable pitch. |
-| 14 | SPAN | Third-party (free) | A useful spectrum-analysis alternative for Westend-style kick tuning; overlaps Spectrum. |
-| 15 | STING!64 / STING | Max for Live | Generate original MIDI ideas quickly, then reshape them; especially relevant to bass grooves. |
-| 16 | Sylenth1 | Third-party | Promising compact, warm virtual-analog bass palette; test against current synths before buying. |
-| 17 | Echo | Native | Creates dark, wet, rhythmic vocal throws and transitions in a single device. |
-| 18 | Reverb | Native | Establish short, controlled drum space and longer atmospheres while preserving dry impact. |
-| 19 | Limiter | Native | Learn final peak control and exporting responsibly once grooves and balance are working. |
-| 20 | Serum | Third-party | Broad synth and preset ecosystem for expressive bass and leads; overlaps Wavetable, so not a required purchase now. |
-| 21 | Drift | Native | A simpler way to learn analog-style synthesis and audition plucky alternatives. |
-| 22 | SH-101 emulation | Third-party family | Monophonic analog-inspired bass and lead character, useful for the darker sound; exact product unverified. |
-| 23 | Acid V | Third-party | Strong candidate for signature acid textures, slides and cutoff sweeps; valuable when a track needs that specific character. |
-| 24 | LFO Tool | Third-party | Detailed volume shaping and modulation; useful after comparing Kickstart 2 and stock compression, not necessarily in addition. |
+| Rank | Plugin | Acquisition priority | Why it matters to our goals | What we can already try in Ableton / caveats |
+|---:|---|---|---|---|
+| 10 | Auto-Tune | Vocal-dependent | A specialist for sung pitch treatment; spoken hooks and stock Auto Shift reduce the immediate need. | Auto Shift when available; verify pitch-correction needs. |
+| 11 | Sonnox Oxford Inflator | Defer | Potential density/loudness refinement after solid balance; evaluate against controlled stock saturation. | Saturator for broad fullness exploration; not an identical algorithm. |
+| 12 | Pultec EQ | Defer | Broad musical tonal polish, including the brightening role discussed in Styler's chain; not needed for foundational EQ. | EQ Eight for broad tonal shaping; exact Pultec variant unverified. |
+| 13 | UAD Dangerous EQ | Defer | Specialized mastering EQ; EQ Eight can already address broad low-frequency cleanup needs. | EQ Eight for low-frequency cleanup; exact Dangerous EQ model unverified. |
+| 14 | UAD Precision Maximizer | Defer | Optional final loudness refinement, low priority before producing consistently good mixes. | Limiter for peak management; not a direct emulation. |
 
-## Tier C — Specialized stock effects and selective refinements (25–32)
+## Shopping strategy
 
-| Rank | Tool | Type | Why it matters to our goals |
-|---:|---|---|---|
-| 25 | Delay | Native | Simple repeats and slap effects for vocal hooks and fills; overlaps Echo. |
-| 26 | Glue Compressor | Native | Subtle drum/bus cohesion; useful when group dynamics warrant it rather than as a default. |
-| 27 | Hybrid Reverb | Native | More flexible spaces and textures; standard Reverb covers many current needs. |
-| 28 | Auto Shift | Native | Correct or reshape vocal pitch and formants for dark spoken or sung hooks when needed. |
-| 29 | Auto Pan | Native | Adds movement to hats, percussion and supporting textures. |
-| 30 | Chorus-Ensemble | Native | Thickens and widens selected upper layers; always check mono compatibility. |
-| 31 | Erosion | Native | Adds specialized noise or grit to individual hits; optional tonal detail. |
-| 32 | Flanger | Native | Occasional expressive vocal or synth textures; usually a small parallel blend. |
-
-## Tier D — Deferred purchases and specialized finishing (33–37)
-
-| Rank | Tool | Type | Why it matters to our goals |
-|---:|---|---|---|
-| 33 | Auto-Tune | Third-party family | A specialist for sung pitch treatment; spoken hooks and stock Auto Shift reduce the immediate need. |
-| 34 | Sonnox Oxford Inflator | Third-party | Potential density/loudness refinement after solid balance; evaluate against controlled stock saturation. |
-| 35 | Pultec EQ | Third-party family | Broad musical tonal polish, including the brightening role discussed in Styler's chain; not needed for foundational EQ. |
-| 36 | UAD Dangerous EQ | Third-party family | Specialized mastering EQ; EQ Eight can already address broad low-frequency cleanup needs. |
-| 37 | UAD Precision Maximizer | Third-party | Optional final loudness refinement, low priority before producing consistently good mixes. |
-
-## What to try first outside Ableton
-
-- **Kickstart 2 (#6):** first paid external trial; compare the curve against stock Compressor on the same original kick/bass.
-- **Snapback (#9):** next paid external trial if our drum layering remains a bottleneck; compare with manual Simpler/audio layering.
-- **SPAN (#14):** free option for additional frequency analysis; try anytime.
-- **STING!64 (#15):** try if the version and Max for Live compatibility are confirmed; compare with hand-authored MIDI.
-- Choose **one** next synth if our native tools cannot produce a desired tone. Avoid buying all competing synths together.
-- Keep mastering purchases for later. Styler's chain is a useful study, not an immediate shopping cart.
+- Trial **Kickstart 2** and **Snapback** first, with same-source, loudness-matched comparisons to the stock approaches.
+- **SPAN** is free; download when useful. **STING!64** is an external MIDI tool; confirm the version, availability, cost, and Max for Live compatibility first.
+- Choose one next synth that fills a genuine gap. Don't buy all of Sylenth1, Serum, an SH-101 emulation and Acid V just because they are on the list.
+- Keep specialized mastering purchases for later, after we can reliably produce a great mix. Max Styler's chain is an artist study rather than a present shopping cart.
+- The table orders current interest, not exact pricing. Price/availability research should be dated and verified at purchase time.
 
 ## Adjacent tools: sample and preset sourcing (not plugins)
 
-Sourcing good sounds is foundational, but it is not interchangeable with sound processing. For our goals, the sample/preset services and libraries currently cataloged are prioritized separately: 1. Splice (broad sound discovery), 2. Wave Alchemy (drum selection and texture), 3. Blanc (top-loop candidates), 4. Deceiver (synth preset exploration), 5. Production Music Live (broader learning and sound resources). This order is a provisional workflow preference, not a product quality ranking. See [sample tools](sample-tools.md).
+Sourcing good sounds is foundational, but it is not interchangeable with sound processing. For reference, the cataloged sample/preset services have their own separate provisional sourcing priority: 1. Splice (broad sound discovery), 2. Wave Alchemy (drum selection and texture), 3. Blanc (top loops), 4. Deceiver (synth presets), 5. Production Music Live (learning and sound resources). These are not included in the plugin rankings. See [sample tools](sample-tools.md).
 
-## Maintenance rule — every addition reranks
+## Maintenance rule — every eligible addition reranks
 
-- This page is the **single source of truth** for plugin priorities. When a plugin or native device is added anywhere in the catalog, insert it into the best-fit position here in the **same update/commit**. Do not simply append it.
-- Shift and renumber every affected entry so ranks remain unique and consecutive from 1 to the total. Maintain tier boundaries/labels and the external-trial shortlist as appropriate; do not freeze ranks in other topic files.
-- Include every distinct cataloged device, including native tools; expand grouped products (e.g. Reverb and Hybrid Reverb) into separate entries. Treat a product family whose precise version is unknown as one entry until distinguished. Treat upgrades of an existing tool as a replacement unless retaining the legacy version is explicitly useful.
-- If a new item is a sample source, preset vendor, or other non-plugin resource, add it to the adjacent-tool list as appropriate instead of pretending it is an audio plugin.
-- Reassess ranks after meaningful tests, changed project needs, or new evidence. Update the date and note the reason for material changes in the commit message. Do not elevate a plugin solely because a famous artist uses it.
-- Check the [instrument catalog](instruments-midi.md), [effects catalog](audio-effects.md), and [mastering catalog](mastering.md) against this list for omissions and duplicates. The counts, ranks, and cross-references must match.
+- This page is the **single source of truth** for external plugin acquisition priorities. Whenever a non-native plugin or separately acquired Max for Live device is added anywhere in the catalog, insert it at the best-fit position in this ranking in the **same update/commit**. Never simply append a new tool by default.
+- Do **not** rank built-in Ableton instruments, audio effects, MIDI effects or analysis devices, regardless of Live edition. Keep them in the reference catalog and mention as alternatives.
+- Shift and renumber entries so ranks remain unique and consecutive from 1 to the total. Keep tier labels, rationale and acquisition priorities current. Do not hard-code rank numbers in other topic files.
+- Treat an unidentified plugin family as one entry until its precise product is identified. Upgrade an existing entry rather than duplicate it unless both versions are relevant.
+- Free external tools remain eligible and must be labeled. A sample service, preset vendor or other non-plugin resource belongs in the separate sourcing list.
+- Reassess priorities after meaningful tests, purchases, changed goals, or new evidence; update dates and record material changes in the commit message. If a tool is acquired, mark it as such so the next acquisition is clear.
+- Check [instruments](instruments-midi.md), [effects](audio-effects.md), and [mastering](mastering.md) against the ranking for all eligible tools and no duplicate or native entries.
 
 See the [main plugin reference](README.md) and [practice plan](../learning/practice-plan.md).

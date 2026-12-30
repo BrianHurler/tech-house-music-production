@@ -4,7 +4,7 @@ Living catalog started December 29, 2026. Includes native Ableton Live devices, 
 
 ## Start with our priorities
 
-[**Full living plugin ranking**](priority-ranking.md) — every cataloged plugin and native device, ordered by importance to our current production goals. Each addition must be inserted into the appropriate rank and the rest renumbered in the same update.
+[**External plugin shopping ranking**](priority-ranking.md) — non-native plugins and separately acquired Max for Live devices ordered by incremental value to our production goals. Free external tools are eligible; built-in Ableton devices stay in this reference, not the shopping list. Insert each new eligible tool into the appropriate rank and renumber the rest in the same update.
 
 ## Browse by purpose
 
@@ -36,7 +36,7 @@ Evidence: [John Summit](../artist-studies/john-summit.md), [Westend](../artist-s
 
 ## Learning and purchasing priorities
 
-The [living priority ranking](priority-ranking.md) is the authoritative learning order and trial shortlist. Prefer building transferable skills with native tools; buy external tools only when they solve an identified problem. Verify edition, platform, licensing, version, and current pricing before purchasing.
+The [living shopping ranking](priority-ranking.md) is the authoritative external acquisition and trial shortlist. Prefer building transferable skills with native tools; buy external tools only when they solve an identified problem. Verify edition, platform, licensing, version, and current pricing before purchasing.
 
 ## How to maintain an entry
 
@@ -46,6 +46,6 @@ For each new tool record:
 - Documented artist usage, source link or local artist-study link, and what the evidence actually shows. Mark unknowns explicitly.
 - A stock alternative or competing tool and its limitations.
 - Our status: discussed, installed (only if confirmed), testing, or adopted; add dated observations and useful settings from original tests.
-- Insert the tool into the [priority ranking](priority-ranking.md) at the best-fit position, shifting and renumbering lower ranks in the same change.
+- For a non-native plugin or separately acquired Max for Live device only, insert it into the [shopping ranking](priority-ranking.md) at the best-fit position, shifting and renumbering lower ranks in the same change. Native Ableton devices remain cataloged but unranked.
 
 Do not confuse artist settings with universal recommendations. Keep descriptions concise, cross-link technique notes, and avoid redistributing sample assets or proprietary sessions.

@@ -32,7 +32,7 @@ Other sources worth checking: [Scraps Audio](https://scrapsaudio.com/collections
 
 ## Plugin learning priorities
 
-See the [living plugin priority ranking](../plugins/priority-ranking.md) for the current order of learning and trial priorities, including native tools and third-party options. Check edition/version compatibility and current prices before installing or purchasing. Study authorized projects before buying expensive plugins; missing plugins can reduce editability even if audio stems are provided.
+See the [living external plugin shopping ranking](../plugins/priority-ranking.md) for the current order of acquisition and trial priorities. Native Ableton tools remain in the [plugin reference](../plugins/README.md), not the shopping list. Check edition/version compatibility and current prices before installing or purchasing. Study authorized projects before buying expensive plugins; missing plugins can reduce editability even if audio stems are provided.
 
 ## Project-study protocol
 
