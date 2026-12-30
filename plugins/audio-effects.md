@@ -12,6 +12,7 @@ All tools below have been discussed as part of the Ableton learning workflow. Un
 | Glue Compressor | Bus-style dynamics processing. | Gently unify drum or instrument groups. | None documented. |
 | Drum Buss | Combines drum-oriented tone, transient, dynamics and saturation controls. | Add body or impact to grouped percussion. | [John Summit](../artist-studies/john-summit.md): drum processing. |
 | Saturator | Adds nonlinear distortion and harmonics. | Help bass translate beyond sub-heavy speakers; add texture or fullness. | None documented specifically. |
+| [Thermal](https://output.com/products/thermal) (Output) | Third-party interactive multistage distortion with frequency-band splitting, modulation and XY macro control. | Add harmonics, crunch or density to drums, percussion, upper bass and synths; selectively treat frequency ranges. | [Westend](../artist-studies/westend.md): user-reported use of “Overhead Slam” preset (Dec 29, 2026); track, routing and settings unverified. |
 | Snapback (Cableguys / BT) | Third-party transient-triggered drum layering: a short pre-hit layer and/or aligned attack, body or texture sample. | Give soft hats a sharper onset, add weight to snares/claps, or make percussion feel more animated. | Westend: user-reported usage (Dec 29, 2026); exact video/link and settings pending verification. |
 | Erosion | Adds selected noise or sine-modulated texture. | Add grit or air to percussion and synths. | None documented. |
 | Utility | Gain, phase/stereo and width management. | Gain-match processing, mono-check, manage bass layers. | [Westend](../artist-studies/westend.md): mono utility in his bass rack. |
@@ -32,6 +33,14 @@ Stock Compressor is a practical alternative to dedicated ducking tools, but a de
 **Our test:** put Kickstart 2 on the bass group if both layers need to make room for the same kick. In sync mode try a quarter-note cycle at 126 BPM (~476 ms between kicks), adjusting the return curve by ear; for changing patterns route the kick to the external sidechain and switch to Audio mode. Compare with the stock Compressor at similar perceived level and ducking depth. Status: discussed, not confirmed purchased or tested.
 
 The version-specific Westend attribution comes from a later user observation, not proof of settings in the original tutorial. The manufacturer's site also features endorsements from David Guetta, Hardwell and Armin van Buuren; these are vendor-reported endorsements, not independently inspected project sessions.
+
+### Thermal: controlled distortion and drum character
+
+[Official Output product page](https://output.com/products/thermal) (consulted December 29, 2026; $75 sale / $149 regular). Thermal is a multistage distortion processor that can split processing by frequency range. It can add harmonics and texture, alter dynamics and create evolving color through its XY controls and modulation, rather than simply raise a track's level.
+
+**Westend preset to audition:** “Overhead Slam” (user-reported spelling and usage). Its name suggests a drum/overhead-oriented aggressive character; the precise preset behavior and Westend's routing or modifications are unverified.
+
+**Our test:** audition the preset on an original hat/percussion group or clap layer, then on a separate upper bass layer if appropriate. Reduce the wet blend as needed, match output loudness with the bypassed signal, and listen for sharper or denser perceived drum impact without brittle highs, flattened transients or muddy low end. Compare with Ableton Saturator and Drum Buss; preserve the clean kick/sub instead of distorting everything by default. Status: discussed, not confirmed purchased or tested.
 
 ### Snapback: adding new drum material rather than just reshaping it
 

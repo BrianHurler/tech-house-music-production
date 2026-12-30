@@ -22,6 +22,7 @@ Living catalog started December 29, 2026. Includes native Ableton Live devices, 
 | John Summit | Ableton Operator | Saw-based bass with a low-pass filter and envelope modulation |
 | John Summit | Ableton Compressor / Drum Buss | Kick-triggered bass ducking / drum processing |
 | Westend | SPAN | Inspect kick spectrum and tuning |
+| Westend | Thermal (Output) | Multiband distortion; user-reported use of “Overhead Slam” preset, exact application unverified |
 | Westend | Snapback (Cableguys / BT) | Drum layering; user reported usage, exact demonstration pending verification |
 | Westend | STING!64 + Sylenth1 | Generate MIDI bass patterns; play them through a prebuilt synth rack |
 | Westend | MIDI GROOVR v1 (CRACKD Records) | MIDI groove generation; user-reported usage; exact track, settings and tutorial unverified |

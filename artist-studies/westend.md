@@ -57,3 +57,5 @@ Westend also uses ValhallaRoom (Valhalla DSP) and Endless Smile (Dada Life / Tai
 Westend also uses Soundtoys EchoBoy and likes the preset identified by the user as “Galaxy” (December 29, 2026 observation). The exact preset spelling/location, tutorial, track, timing and other parameters remain unverified. See the [EchoBoy effects entry](../plugins/audio-effects.md#echoboy-vintage-flavored-rhythmic-delay) and [shopping ranking](../plugins/priority-ranking.md).
 
 Westend also uses CRACKD Records MIDI GROOVR v1, per the user's observation (December 29, 2026). Exact session, track and settings have not been verified. See the [MIDI tools reference](../plugins/instruments-midi.md#midi-groovr-v1-rhythmic-midi-inspiration) for the device and demo details.
+
+Westend also uses Output Thermal with the preset reported as “Overhead Slam” (December 29, 2026 user observation). Exact session, track, routing, wet/dry level and any other settings remain unverified. See [Thermal in the effects catalog](../plugins/audio-effects.md#thermal-controlled-distortion-and-drum-character) and the [shopping ranking](../plugins/priority-ranking.md).
