@@ -41,3 +41,7 @@ Source: [artist tutorial on YouTube](https://www.youtube.com/watch?v=JOAKpAJCi0c
 - Which kick length and ducking curve best suit our own groove?
 - What stock Wavetable/Operator settings give the desired bass character?
 - Can a simple two-layer clap feel like one natural, cohesive sound?
+
+## Additional tool observation (December 29, 2026)
+
+Westend uses Cableguys/BT Snapback, per a later user observation. The specific video, channel and settings have not yet been identified; do not assume this was part of the one-hour tutorial above. See [Snapback and audio effects](../plugins/audio-effects.md) for its pre-hit/transient layering functions and our planned experiment.

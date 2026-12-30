@@ -18,6 +18,7 @@ Living catalog started December 29, 2026. Includes native Ableton Live devices, 
 | John Summit | Ableton Operator | Saw-based bass with a low-pass filter and envelope modulation |
 | John Summit | Ableton Compressor / Drum Buss | Kick-triggered bass ducking / drum processing |
 | Westend | SPAN | Inspect kick spectrum and tuning |
+| Westend | Snapback (Cableguys / BT) | Drum layering; user reported usage, exact demonstration pending verification |
 | Westend | STING!64 + Sylenth1 | Generate MIDI bass patterns; play them through a prebuilt synth rack |
 | Westend | Tuner / Utility | Pitch checking and mono management in the bass workflow |
 | Westend | Serum | Familiar lead presets and sound design |
@@ -32,7 +33,7 @@ Evidence: [John Summit](../artist-studies/john-summit.md), [Westend](../artist-s
 
 1. **Learn now:** Live's Operator, Wavetable, Simpler, EQ Eight, Compressor, Utility, Spectrum, Tuner, Drum Buss, Saturator, and time-based effects. Device availability depends on the Live version/edition.
 2. **Try when useful:** free SPAN; STING!64 if compatible with our setup. A pattern generator is an aid to auditioning and editing original MIDI, not a substitute for choosing notes and sounds.
-3. **Compare before buying:** Serum, Sylenth1, SH-101 emulations, LFO Tool, Kickstart, and vocal processors. Buy only when a particular workflow or tone is hard to achieve with existing tools.
+3. **Compare before buying:** Serum, Sylenth1, SH-101 emulations, LFO Tool, Kickstart, Snapback, and vocal processors. Buy only when a particular workflow or tone is hard to achieve with existing tools.
 4. **Later:** specialized mastering tools, after repeatable mix quality and loudness-matched comparisons.
 
 Prices are deliberately not frozen in this reference. Verify edition, platform, licensing, version, and current vendor pricing before purchasing.

@@ -12,12 +12,24 @@ All tools below have been discussed as part of the Ableton learning workflow. Un
 | Glue Compressor | Bus-style dynamics processing. | Gently unify drum or instrument groups. | None documented. |
 | Drum Buss | Combines drum-oriented tone, transient, dynamics and saturation controls. | Add body or impact to grouped percussion. | [John Summit](../artist-studies/john-summit.md): drum processing. |
 | Saturator | Adds nonlinear distortion and harmonics. | Help bass translate beyond sub-heavy speakers; add texture or fullness. | None documented specifically. |
+| Snapback (Cableguys / BT) | Third-party transient-triggered drum layering: a short pre-hit layer and/or aligned attack, body or texture sample. | Give soft hats a sharper onset, add weight to snares/claps, or make percussion feel more animated. | Westend: user-reported usage (Dec 29, 2026); exact video/link and settings pending verification. |
 | Erosion | Adds selected noise or sine-modulated texture. | Add grit or air to percussion and synths. | None documented. |
 | Utility | Gain, phase/stereo and width management. | Gain-match processing, mono-check, manage bass layers. | [Westend](../artist-studies/westend.md): mono utility in his bass rack. |
 | LFO Tool (Xfer Records) | Third-party volume/filter modulation with editable LFO shapes. | Precision bass ducking shaped around the kick's duration. | [Westend](../artist-studies/westend.md): bass volume shaping. |
 | Kickstart (Cableguys / Nicky Romero) | Third-party rhythmic volume shaping plugin. | Quickly create kick-like ducking for sustained layers or FX. | [Westend](../artist-studies/westend.md): some sustained/FX channels. |
 
 Stock Compressor is a practical alternative to dedicated ducking tools, but a detector-driven compressor is not identical to a fixed volume curve. Check trigger availability, groove timing, and what happens when the kick stops. See [sidechaining and mixing](../mixing-mastering/mixing.md).
+
+### Snapback: adding new drum material rather than just reshaping it
+
+[Manufacturer manual](https://downloads.cableguys.com/Cableguys-Snapback-Manual.pdf?v=1.1) (consulted December 29, 2026). Snapback detects drum transients and triggers supplemental samples. Its distinct sections can work independently:
+
+- **Snapback:** a brief reversed or anticipatory texture immediately before the original hit, creating a sense of motion.
+- **Transient:** a sample aligned with the hit to add attack, body, a tail or texture.
+
+This is not just EQ or a transient shaper: it introduces additional audio. It is especially relevant to our discussion of Westend's soft open-hat onset, layering a short closed hat, clap texture and fuller, more natural snares. That earlier lesson does not establish he used Snapback for those particular examples.
+
+**Our test:** insert on a single original drum track, audition the Transient layer first, reduce layer volume, compare at matched loudness, then audition a short pre-hit layer. Check phase/polarity, timing and unnecessary low end, particularly on kicks. Manual Ableton layering with separate sample tracks is a stock alternative, but aligning pre-hit and transient samples takes more effort. Status: discussed, not confirmed purchased or tested.
 
 ## Vocal and spatial effects
 
