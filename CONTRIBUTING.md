@@ -1,0 +1,11 @@
+# Keeping the knowledge base useful
+
+Add new findings to the existing topic file. Use new files when a topic warrants its own reference.
+
+For a technical experiment, note the date, problem, device or sample, starting parameters, one variable changed, how the result was evaluated, and what was actually learned. Compare levels fairly. Mark unresolved observations as hypotheses.
+
+For an artist study, include the source link when known, identify which points come from the artist versus our interpretation, and paraphrase the teaching. Avoid exact music notation, arrangements of released tracks, copyrighted audio, or unofficial downloads. Treat authorized project files as learning materials subject to their license.
+
+For research on tools, prices, venues, social platforms, or label policies, add the date and source. Recheck before spending money or relying on a claim. Existing discussions may be useful but are not independently verified data.
+
+Public repository: publish educational observations and creative direction; do not add sensitive personal context, identities of private collaborators, sample assets, or drafts of confidential business communications.
