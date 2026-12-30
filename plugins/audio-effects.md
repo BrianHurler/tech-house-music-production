@@ -55,6 +55,13 @@ This is not just EQ or a transient shaper: it introduces additional audio. It is
 | Chorus-Ensemble | Modulated delay-based thickening and stereo movement. | Wider supporting textures. | None documented. |
 | Auto Pan | Automates amplitude/panning movement. | Rhythmic stereo motion or tremolo-style modulation. | None documented. |
 | Flanger | Modulated short-delay comb filtering. | Moving texture, often better blended with a dry vocal. | [Westend](../artist-studies/westend.md): flanging in a parallel rack; exact plugin not established. |
+| [Infiltrator 2](https://deviousmachines.com/product/infiltrator/) (Devious Machines) | Third-party sequenced multi-effects processor combining filters, distortion, pitch, rhythmic modulation, delay, reverb and spectral effects. | Rapidly design animated synth layers, effect throws, fills and transitions without many separate devices. | Mentioned during our ongoing plugin/Westend discussion; specific artist usage and exact version in the source are unconfirmed. |
+
+### Infiltrator 2: evolving creative multi-effects
+
+[Official product overview](https://deviousmachines.com/product/infiltrator/) (consulted December 29, 2026). The current cataloged product can chain up to ten effect modules from a library of 54. Its step sequencer can enable combinations of effects rhythmically, while envelopes and macros vary parameters over time. It processes existing audio rather than creating the original MIDI or bass sound.
+
+**Our test:** start with an original synth stab, bass upper layer or vocal one-shot and an otherwise stable groove. Experiment with one filter or rhythmic modulation module, then a brief delay/pitch effect for the end of a phrase. Compare against an Ableton rack using Auto Filter, Auto Pan, Echo, and automation at a matched level. Keep the dry kick/deep sub stable; elaborate processing is optional and should create meaningful variation rather than distract from the groove. Status: discussed, not confirmed purchased or tested. We are documenting Infiltrator 2 as the presently described product; the exact version seen or mentioned by an artist is not established.
 
 For a dramatic wet vocal, use an echo/reverb return or effect rack rather than sacrificing all direct clarity. Formant adjustment changes perceived vocal timbre and differs from pitch transposition. See [vocal production](../vocals/vocal-production.md).
 

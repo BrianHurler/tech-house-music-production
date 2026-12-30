@@ -1,6 +1,6 @@
 # External plugin shopping ranking
 
-**Living shopping ranking — updated December 29, 2026.** All 14 non-native plugins/device families currently in the catalog, ranked by incremental value to our production goals. The native Ableton devices remain in the [full plugin reference](README.md) and are deliberately excluded from this shopping list. Free third-party tools and independently acquired Max for Live devices are eligible, but clearly marked; they do not count as paid purchases.
+**Living shopping ranking — updated December 29, 2026.** All 15 non-native plugins/device families currently in the catalog, ranked by incremental value to our production goals. The native Ableton devices remain in the [full plugin reference](README.md) and are deliberately excluded from this shopping list. Free third-party tools and independently acquired Max for Live devices are eligible, but clearly marked; they do not count as paid purchases.
 
 ## Ranking method
 
@@ -17,30 +17,32 @@ Rank potential acquisitions by how directly they solve a current production prob
 | 3 | SPAN | Free download | A useful spectrum-analysis alternative for Westend-style kick tuning; overlaps Spectrum. | Spectrum. |
 | 4 | STING!64 / STING | Check compatibility | Generate original MIDI ideas quickly, then reshape them; especially relevant to bass grooves. | Hand-author MIDI; verify Max for Live/version requirements. |
 
-## Sound palette and alternative workflow (5–9)
+## Sound palette and alternative workflow (5–10)
 
 | Rank | Plugin | Acquisition priority | Why it matters to our goals | What we can already try in Ableton / caveats |
 |---:|---|---|---|---|
 | 5 | Sylenth1 | Compare synths | Promising compact, warm virtual-analog bass palette; test against current synths before buying. | Operator, Drift or Wavetable; compare tones before buying. |
-| 6 | Serum | Compare synths | Broad synth and preset ecosystem for expressive bass and leads; overlaps Wavetable, so not a required purchase now. | Wavetable; useful if particular Serum presets/workflow justify it. |
-| 7 | SH-101 emulation | Compare synths | Monophonic analog-inspired bass and lead character, useful for the darker sound; exact product unverified. | Drift or Operator; exact SH-101 plugin developer/version unverified. |
-| 8 | Acid V | Specific character | Strong candidate for signature acid textures, slides and cutoff sweeps; valuable when a track needs that specific character. | A resonant mono synth with glide and cutoff automation. |
-| 9 | LFO Tool | Alternative to #1 | Detailed volume shaping and modulation; useful after comparing Kickstart 2 and stock compression, not necessarily in addition. | Kickstart 2 or Compressor for basic ducking; avoid duplicate purchases unless deeper modulation is useful. |
+| 6 | Infiltrator 2 (Devious Machines) | Trial for creative FX | Sequenced multi-effects accelerate evolving synth textures, dark vocal throws, rhythmic processing and transitions on sounds we already have. | Ableton effect racks, Auto Filter, Auto Pan, Echo and automation cover many individual tasks; demo for workflow speed rather than stacking extra effects by default. |
+| 7 | Serum | Compare synths | Broad synth and preset ecosystem for expressive bass and leads; overlaps Wavetable, so not a required purchase now. | Wavetable; useful if particular Serum presets/workflow justify it. |
+| 8 | SH-101 emulation | Compare synths | Monophonic analog-inspired bass and lead character, useful for the darker sound; exact product unverified. | Drift or Operator; exact SH-101 plugin developer/version unverified. |
+| 9 | Acid V | Specific character | Strong candidate for signature acid textures, slides and cutoff sweeps; valuable when a track needs that specific character. | A resonant mono synth with glide and cutoff automation. |
+| 10 | LFO Tool | Alternative to #1 | Detailed volume shaping and modulation; useful after comparing Kickstart 2 and stock compression, not necessarily in addition. | Kickstart 2 or Compressor for basic ducking; avoid duplicate purchases unless deeper modulation is useful. |
 
-## Conditional and deferred purchases (10–14)
+## Conditional and deferred purchases (11–15)
 
 | Rank | Plugin | Acquisition priority | Why it matters to our goals | What we can already try in Ableton / caveats |
 |---:|---|---|---|---|
-| 10 | Auto-Tune | Vocal-dependent | A specialist for sung pitch treatment; spoken hooks and stock Auto Shift reduce the immediate need. | Auto Shift when available; verify pitch-correction needs. |
-| 11 | Sonnox Oxford Inflator | Defer | Potential density/loudness refinement after solid balance; evaluate against controlled stock saturation. | Saturator for broad fullness exploration; not an identical algorithm. |
-| 12 | Pultec EQ | Defer | Broad musical tonal polish, including the brightening role discussed in Styler's chain; not needed for foundational EQ. | EQ Eight for broad tonal shaping; exact Pultec variant unverified. |
-| 13 | UAD Dangerous EQ | Defer | Specialized mastering EQ; EQ Eight can already address broad low-frequency cleanup needs. | EQ Eight for low-frequency cleanup; exact Dangerous EQ model unverified. |
-| 14 | UAD Precision Maximizer | Defer | Optional final loudness refinement, low priority before producing consistently good mixes. | Limiter for peak management; not a direct emulation. |
+| 11 | Auto-Tune | Vocal-dependent | A specialist for sung pitch treatment; spoken hooks and stock Auto Shift reduce the immediate need. | Auto Shift when available; verify pitch-correction needs. |
+| 12 | Sonnox Oxford Inflator | Defer | Potential density/loudness refinement after solid balance; evaluate against controlled stock saturation. | Saturator for broad fullness exploration; not an identical algorithm. |
+| 13 | Pultec EQ | Defer | Broad musical tonal polish, including the brightening role discussed in Styler's chain; not needed for foundational EQ. | EQ Eight for broad tonal shaping; exact Pultec variant unverified. |
+| 14 | UAD Dangerous EQ | Defer | Specialized mastering EQ; EQ Eight can already address broad low-frequency cleanup needs. | EQ Eight for low-frequency cleanup; exact Dangerous EQ model unverified. |
+| 15 | UAD Precision Maximizer | Defer | Optional final loudness refinement, low priority before producing consistently good mixes. | Limiter for peak management; not a direct emulation. |
 
 ## Shopping strategy
 
 - Trial **Kickstart 2** and **Snapback** first, with same-source, loudness-matched comparisons to the stock approaches.
 - **SPAN** is free; download when useful. **STING!64** is an external MIDI tool; confirm the version, availability, cost, and Max for Live compatibility first.
+- Trial **Infiltrator 2** when we want a faster creative-FX workflow for synth variation, fills and transitions; evaluate against an Ableton effects rack.
 - Choose one next synth that fills a genuine gap. Don't buy all of Sylenth1, Serum, an SH-101 emulation and Acid V just because they are on the list.
 - Keep specialized mastering purchases for later, after we can reliably produce a great mix. Max Styler's chain is an artist study rather than a present shopping cart.
 - The table orders current interest, not exact pricing. Price/availability research should be dated and verified at purchase time.
