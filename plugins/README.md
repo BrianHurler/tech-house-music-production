@@ -4,7 +4,7 @@ Living catalog started December 29, 2026. Includes native Ableton Live devices, 
 
 ## Start with our priorities
 
-[**External plugin shopping ranking**](priority-ranking.md) — non-native plugins and separately acquired Max for Live devices ordered by incremental value to our production goals. Free external tools are eligible; built-in Ableton devices stay in this reference, not the shopping list. Insert each new eligible tool into the appropriate rank and renumber the rest in the same update.
+[**External plugin shopping ranking**](priority-ranking.md) — non-native plugins and separately acquired Max for Live devices ordered by incremental value to our production goals, with dated prices and source links. Free external tools are eligible; built-in Ableton devices stay in this reference, not the shopping list. Insert each new eligible tool into the appropriate rank and renumber the rest in the same update.
 
 ## Browse by purpose
 
@@ -26,6 +26,7 @@ Living catalog started December 29, 2026. Includes native Ableton Live devices, 
 | Westend | STING!64 + Sylenth1 | Generate MIDI bass patterns; play them through a prebuilt synth rack |
 | Westend | Tuner / Utility | Pitch checking and mono management in the bass workflow |
 | Westend | Serum | Familiar lead presets and sound design |
+| Westend | Infiltrator (Devious Machines) | Creative multi-effects; user-confirmed usage, exact version, application and settings pending verification |
 | Westend | Arturia Acid V | TB-303-style acid bass synthesis; user-reported usage, precise application pending verification |
 | Westend | LFO Tool / Kickstart (Kickstart 2 per later user observation) | Volume shaping and sidechain ducking on different channels |
 | Max Styler | SH-101 plugin + STING!64 | Synth and MIDI pattern generation; cutoff automation visible |
@@ -46,6 +47,6 @@ For each new tool record:
 - Documented artist usage, source link or local artist-study link, and what the evidence actually shows. Mark unknowns explicitly.
 - A stock alternative or competing tool and its limitations.
 - Our status: discussed, installed (only if confirmed), testing, or adopted; add dated observations and useful settings from original tests.
-- For a non-native plugin or separately acquired Max for Live device only, insert it into the [shopping ranking](priority-ranking.md) at the best-fit position, shifting and renumbering lower ranks in the same change. Native Ableton devices remain cataloged but unranked.
+- For a non-native plugin or separately acquired Max for Live device only, insert it into the [shopping ranking](priority-ranking.md) at the best-fit position, shifting and renumbering lower ranks in the same change. Record a dated, sourced price or indicate why it cannot be established. Native Ableton devices remain cataloged but unranked.
 
 Do not confuse artist settings with universal recommendations. Keep descriptions concise, cross-link technique notes, and avoid redistributing sample assets or proprietary sessions.

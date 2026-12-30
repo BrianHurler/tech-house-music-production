@@ -50,4 +50,4 @@ Arturia Acid V is another tool Westend uses, per a later user observation (Decem
 
 Kickstart 2 for sidechaining is another user-reported version-specific observation (December 29, 2026). Earlier notes distinguish LFO Tool on bass from Kickstart on sustained/FX channels; the newer observation does not establish Westend's exact triggering mode, curve or track. See [Kickstart 2 in the effects catalog](../plugins/audio-effects.md).
 
-Infiltrator (Devious Machines; current product Infiltrator 2) was also mentioned in our subsequent plugin discussion. Artist-specific use was not explicitly established, so it is cataloged as a creative multi-effects tool rather than a verified Westend setting. See the [effects reference](../plugins/audio-effects.md#infiltrator-2-evolving-creative-multi-effects).
+Westend also uses Infiltrator (Devious Machines), per the user's subsequent confirmation (December 29, 2026). The current cataloged product is Infiltrator 2; his exact version, tutorial, routing and settings remain unverified. See the [effects reference](../plugins/audio-effects.md#infiltrator-2-evolving-creative-multi-effects).
