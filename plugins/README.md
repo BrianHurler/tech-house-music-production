@@ -54,7 +54,7 @@ For each new tool record:
 - Exact name, vendor, type (native device, plugin, Max for Live, or other), and category.
 - What it does in plain English; where it belongs in a signal chain.
 - Documented artist usage, source link or local artist-study link, and what the evidence actually shows. Mark unknowns explicitly.
-- A stock alternative or competing tool and its limitations.
+- A stock alternative or competing tool and its limitations. For each paid or potentially paid external tool, add up to three closest verified free non-native alternatives to the [shopping ranking](priority-ranking.md), with download links, functional limitations and relevant compatibility caveats; avoid time-limited trials and mark partial matches.
 - Our status: discussed, installed (only if confirmed), testing, or adopted; add dated observations and useful settings from original tests.
 - For a non-native plugin or separately acquired Max for Live device only, insert it into the [shopping ranking](priority-ranking.md) at the best-fit position, shifting and renumbering lower ranks in the same change. Record a dated, sourced price or indicate why it cannot be established. Native Ableton devices remain cataloged but unranked.
 
