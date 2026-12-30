@@ -21,6 +21,9 @@ Living catalog started December 29, 2026. Includes native Ableton Live devices, 
 |---|---|---|
 | John Summit | Ableton Operator | Saw-based bass with a low-pass filter and envelope modulation |
 | John Summit | Ableton Compressor / Drum Buss | Kick-triggered bass ducking / drum processing |
+| Westend | soothe2 (oeksound) | Adaptive resonance suppression; user-reported usage, exact track/settings unverified |
+| Westend | NS1 Noise Suppressor (Waves) | Automatic background-noise reduction; user-reported usage, exact application unverified |
+| Westend | Pro-Q 3 (FabFilter) | Static and dynamic EQ; attributed from the user's Westend plugin list, exact routing/settings unverified |
 | Westend | SPAN | Inspect kick spectrum and tuning |
 | Westend | Ozone Imager (iZotope) | Stereo width and image monitoring; user-reported usage, exact version and routing unverified |
 | Westend | Thermal (Output) | Multiband distortion; user-reported use of “Overhead Slam” preset, exact application unverified |

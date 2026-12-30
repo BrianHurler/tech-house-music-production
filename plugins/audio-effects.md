@@ -7,6 +7,8 @@ All tools below have been discussed as part of the Ableton learning workflow. Un
 | Tool | What it does | Common use | Documented artist use |
 |---|---|---|---|
 | EQ Eight | Adjusts selected regions of the frequency spectrum. | Remove troublesome resonance, balance a clap or vocal, create space around a bass. | Specific EQ Eight attribution not confirmed; [John Summit](../artist-studies/john-summit.md) discusses EQ/filtering generally. |
+| [Pro-Q 3](https://www.fabfilter.com/downloads/pdf/help/ffproq3-manual.pdf) (FabFilter) | Third-party parametric EQ with up to 24 bands, optional dynamic bell/shelf bands, per-band M/S or L/R processing and spectrum comparison between instances. | Shape tone, identify overlaps, or attenuate an intermittent harsh band while leaving it alone when quiet. | [Westend](../artist-studies/westend.md): attributed from the user’s plugin list (December 30, 2026); routing and settings unverified. |
+| [soothe2](https://oeksound.com/manuals/soothe2/) (oeksound) | Third-party dynamic resonance suppressor that analyzes audio and applies moving, frequency-specific attenuation. | Smooth shifting harsh resonances in cymbals, voices, synths or groups without cutting the entire frequency range constantly. | [Westend](../artist-studies/westend.md): user-reported usage (December 30, 2026); routing and settings unverified. |
 | Auto Filter | Frequency-selective filtering with modulation/automation. | Low-pass a bass, high-pass during a build, animate brightness. | None documented specifically. |
 | Compressor | Reduces level dynamically; external sidechain lets another track control the gain reduction. | Duck bass under the kick or control uneven dynamics. | [Max Styler](../artist-studies/max-styler.md): stock Compressor with kick sidechain visible. [John Summit](../artist-studies/john-summit.md): sidechain compression demonstrated. |
 | Glue Compressor | Bus-style dynamics processing. | Gently unify drum or instrument groups. | None documented. |
@@ -20,6 +22,18 @@ All tools below have been discussed as part of the Ableton learning workflow. Un
 | [Kickstart 2](https://www.kickstart-plugin.com/) (Cableguys / Nicky Romero) | Third-party volume-curve ducking with sync, MIDI or audio triggering and optional low-band-only ducking. | Make space for the kick by lowering bass or other layers with a predictable curve. | [Westend](../artist-studies/westend.md): Kickstart for sustained/FX channels; Kickstart 2 for sidechaining per later user observation, precise channel/settings unverified. |
 
 Stock Compressor is a practical alternative to dedicated ducking tools, but a detector-driven compressor is not identical to a fixed volume curve. Check trigger availability, groove timing, and what happens when the kick stops. See [sidechaining and mixing](../mixing-mastering/mixing.md).
+
+### FabFilter Pro-Q 3: static and dynamic EQ
+
+[Pro-Q 3 manual](https://www.fabfilter.com/downloads/pdf/help/ffproq3-manual.pdf); current [Pro-Q 4 shop](https://www.fabfilter.com/shop/pro-q-4-equalizer-plug-in?currency=USD) ($199 checked December 30, 2026). Pro-Q 3 is the version noted in the artist study. Pro-Q 4 is a newer version; [FabFilter explains access to earlier license keys](https://prod.fabfilter.com/forum/topic/8169/q3-q4). Pro-Q's dynamic bands make level-dependent adjustments, unlike a fixed EQ cut. M/S processing can target frequencies in the center or sides. Comparing the spectra of instances can reveal possible kick/bass or synth/vocal frequency conflicts, but overlap alone is not a problem.
+
+**Our test:** use the same original bass, hat or clap in EQ Eight and Pro-Q; compare a modest static cut at matched output loudness, then test a dynamic bell on an audible resonance that appears only on some hits. Do not indiscriminately notch everything in a busy spectrum. EQ Eight already supports essential static EQ and M/S; Pro-Q's added control and workflow must justify the price. Status: discussed, not confirmed purchased or tested.
+
+### soothe2: adaptive resonance suppression
+
+[Official soothe2 manual](https://oeksound.com/manuals/soothe2/); manufacturer currently offers [soothe3](https://oeksound.com/plugins/soothe2/) for $249, with [eligibility for a complementary soothe2 license](https://oeksound.com/support/complementary-soothe2-license-for-soothe3/) on a perpetual purchase (checked December 30, 2026). Unlike a manually selected Pro-Q 3 dynamic band, soothe2 analyzes the signal and can change the location of many cuts as resonances move. It is not the same as background-noise removal.
+
+**Our test:** start with an original harsh cymbal, clap, synth or vocal at the default soft mode, focus the processing on the bothersome range, gradually raise depth and back off until the music retains its desired bite. Use delta monitoring to hear what is removed and compare bypass at matched perceived level. A bad source or excessive distortion should be improved upstream rather than hidden. EQ Eight or dynamic EQ may be sufficient for known resonances. Status: discussed, not confirmed purchased or tested.
 
 ### Kickstart 2: precise sidechain ducking
 
@@ -57,6 +71,7 @@ This is not just EQ or a transient shaper: it introduces additional audio. It is
 
 | Tool | What it does | Common use | Artist usage / evidence |
 |---|---|---|---|
+| [NS1 Noise Suppressor](https://www.waves.com/plugins/ns1-noise-suppressor) (Waves) | Third-party adaptive, single-fader background-noise suppression intended for voice. | Clean unwanted background noise from a noisy vocal or spoken recording before other vocal effects. | [Westend](../artist-studies/westend.md): user-reported usage (December 30, 2026); routing and settings unverified. |
 | Auto Shift | Real-time pitch correction and vocal pitch/formant processing. | Creative or corrective vocal treatment when compatible with the Live edition/version. | None documented. |
 | Auto-Tune (Antares) | Third-party pitch-correction product family. | Correct or stylize sung notes; choose the appropriate product/mode for formant controls. | None documented; discussed as a possible class of vocal tool, not a selected purchase. |
 | Delay / Echo | Repeats a signal with controllable timing, feedback and tone. | Slap, rhythmic vocal throws, one-word repeats and fading tails. | [Westend](../artist-studies/westend.md): parallel short and long delays; exact device names not established. |
@@ -69,6 +84,12 @@ This is not just EQ or a transient shaper: it introduces additional audio. It is
 | Flanger | Modulated short-delay comb filtering. | Moving texture, often better blended with a dry vocal. | [Westend](../artist-studies/westend.md): flanging in a parallel rack; exact plugin not established. |
 | [Endless Smile](https://tailorednoise-downloads.com/DadaLifePurchase.php) (Dada Life / Tailored Noise) | Third-party macro multi-effect with one intensity control and preconfigured build-up chains. | Automate musical tension and transition motion with combinations of filtering, delay, reverb, distortion and modulation. | [Westend](../artist-studies/westend.md): user-reported usage (Dec 29, 2026); exact mode, track and settings unverified. |
 | [Infiltrator 2](https://deviousmachines.com/product/infiltrator/) (Devious Machines) | Third-party sequenced multi-effects processor combining filters, distortion, pitch, rhythmic modulation, delay, reverb and spectral effects. | Rapidly design animated synth layers, effect throws, fills and transitions without many separate devices. | [Westend](../artist-studies/westend.md): user-confirmed usage (Dec 29, 2026); exact version, tutorial and settings pending verification. |
+
+### NS1: background-noise cleanup
+
+[Waves product page](https://www.waves.com/plugins/ns1-noise-suppressor) and [Sweetwater price](https://www.sweetwater.com/store/detail/NS1NoiseSup--waves-ns1-noise-suppressor-plug-in) ($29.99 checked December 30, 2026). NS1 automatically adapts its noise reduction to the signal and is designed for voice, not stereo widening, resonance suppression or creative synthesis.
+
+**Our test:** if a self-recorded spoken hook has audible room hiss or steady background noise, use NS1 early in its chain before compression, distortion, delay and reverb. Move the fader gently while listening for unnatural syllables or pumping; bypass at matched loudness. Clean sample-library vocals may need no denoising. Ableton clip fades and Gate can clean spaces between phrases, and EQ Eight can filter rumble, but these are not direct equivalents for separating noise underneath speech. Status: discussed, not confirmed purchased or tested.
 
 ### Ozone Imager: stereo width and monitoring
 
