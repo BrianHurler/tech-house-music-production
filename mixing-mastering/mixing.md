@@ -14,7 +14,7 @@ Mixing balances and shapes individual sounds; mastering prepares the completed s
 
 Group two bass tracks if both should duck together. Search Compressor and put it on the group. Expand sidechain controls, enable external sidechain, choose the kick track (usually Post FX as a starting point). Use a fast attack and release that recovers musically before the next desired bass hit. Ratio/threshold govern depth; adjust so the bass yields to the kick without unnecessary pumping. Try ~1–5 ms attack and ~50–150 ms release as an experiment, not universal settings.
 
-Kickstart/LFO Tool are third-party alternatives that use designed volume shapes; trigger/sync depends on the plugin. Westend likes controlling when the bass returns relative to kick length. When using a periodic shape, make sure it behaves as intended during kick breaks.
+[Kickstart 2](../plugins/audio-effects.md#kickstart-2-precise-sidechain-ducking) / LFO Tool are third-party alternatives that use designed volume shapes; trigger/sync depends on the plugin. Westend likes controlling when the bass returns relative to kick length. When using a periodic shape, make sure it behaves as intended during kick breaks.
 
 ## Drum bus and parallel processing
 

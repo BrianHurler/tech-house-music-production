@@ -23,7 +23,7 @@ Living catalog started December 29, 2026. Includes native Ableton Live devices, 
 | Westend | Tuner / Utility | Pitch checking and mono management in the bass workflow |
 | Westend | Serum | Familiar lead presets and sound design |
 | Westend | Arturia Acid V | TB-303-style acid bass synthesis; user-reported usage, precise application pending verification |
-| Westend | LFO Tool / Kickstart | Volume shaping and ducking on different channels |
+| Westend | LFO Tool / Kickstart (Kickstart 2 per later user observation) | Volume shaping and sidechain ducking on different channels |
 | Max Styler | SH-101 plugin + STING!64 | Synth and MIDI pattern generation; cutoff automation visible |
 | Max Styler | Ableton Compressor | External kick-sidechain routing |
 | Max Styler | UAD Dangerous EQ, Sonnox Oxford Inflator, Pultec EQ, UAD Precision Maximizer | His stated master chain |
@@ -34,7 +34,7 @@ Evidence: [John Summit](../artist-studies/john-summit.md), [Westend](../artist-s
 
 1. **Learn now:** Live's Operator, Wavetable, Simpler, EQ Eight, Compressor, Utility, Spectrum, Tuner, Drum Buss, Saturator, and time-based effects. Device availability depends on the Live version/edition.
 2. **Try when useful:** free SPAN; STING!64 if compatible with our setup. A pattern generator is an aid to auditioning and editing original MIDI, not a substitute for choosing notes and sounds.
-3. **Compare before buying:** Serum, Sylenth1, SH-101 emulations, Acid V, LFO Tool, Kickstart, Snapback, and vocal processors. Buy only when a particular workflow or tone is hard to achieve with existing tools.
+3. **Compare before buying:** Serum, Sylenth1, SH-101 emulations, Acid V, LFO Tool, Kickstart 2, Snapback, and vocal processors. Buy only when a particular workflow or tone is hard to achieve with existing tools.
 4. **Later:** specialized mastering tools, after repeatable mix quality and loudness-matched comparisons.
 
 Prices are deliberately not frozen in this reference. Verify edition, platform, licensing, version, and current vendor pricing before purchasing.

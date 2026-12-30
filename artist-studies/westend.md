@@ -47,3 +47,5 @@ Source: [artist tutorial on YouTube](https://www.youtube.com/watch?v=JOAKpAJCi0c
 Westend uses Cableguys/BT Snapback, per a later user observation. The specific video, channel and settings have not yet been identified; do not assume this was part of the one-hour tutorial above. See [Snapback and audio effects](../plugins/audio-effects.md) for its pre-hit/transient layering functions and our planned experiment.
 
 Arturia Acid V is another tool Westend uses, per a later user observation (December 29, 2026). The exact tutorial, musical part and settings are not yet established. See [Acid V in the synth catalog](../plugins/instruments-midi.md).
+
+Kickstart 2 for sidechaining is another user-reported version-specific observation (December 29, 2026). Earlier notes distinguish LFO Tool on bass from Kickstart on sustained/FX channels; the newer observation does not establish Westend's exact triggering mode, curve or track. See [Kickstart 2 in the effects catalog](../plugins/audio-effects.md).

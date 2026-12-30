@@ -16,9 +16,22 @@ All tools below have been discussed as part of the Ableton learning workflow. Un
 | Erosion | Adds selected noise or sine-modulated texture. | Add grit or air to percussion and synths. | None documented. |
 | Utility | Gain, phase/stereo and width management. | Gain-match processing, mono-check, manage bass layers. | [Westend](../artist-studies/westend.md): mono utility in his bass rack. |
 | LFO Tool (Xfer Records) | Third-party volume/filter modulation with editable LFO shapes. | Precision bass ducking shaped around the kick's duration. | [Westend](../artist-studies/westend.md): bass volume shaping. |
-| Kickstart (Cableguys / Nicky Romero) | Third-party rhythmic volume shaping plugin. | Quickly create kick-like ducking for sustained layers or FX. | [Westend](../artist-studies/westend.md): some sustained/FX channels. |
+| [Kickstart 2](https://www.kickstart-plugin.com/) (Cableguys / Nicky Romero) | Third-party volume-curve ducking with sync, MIDI or audio triggering and optional low-band-only ducking. | Make space for the kick by lowering bass or other layers with a predictable curve. | [Westend](../artist-studies/westend.md): Kickstart for sustained/FX channels; Kickstart 2 for sidechaining per later user observation, precise channel/settings unverified. |
 
 Stock Compressor is a practical alternative to dedicated ducking tools, but a detector-driven compressor is not identical to a fixed volume curve. Check trigger availability, groove timing, and what happens when the kick stops. See [sidechaining and mixing](../mixing-mastering/mixing.md).
+
+### Kickstart 2: precise sidechain ducking
+
+[Official product site](https://www.kickstart-plugin.com/) and [manual](https://downloads.cableguys.com/Nicky-Romero-Kickstart-2-Manual.pdf?v=2.0.8) (consulted December 29, 2026). Kickstart 2 sets a repeatable volume envelope rather than dynamically calculating gain reduction like a conventional compressor.
+
+- **Sync:** repeats the selected curve at a tempo-synced interval. Convenient for straight four-on-the-floor kicks, but will keep ducking during kick-free sections unless bypassed or automated.
+- **Audio:** routes the actual kick to the plugin sidechain so each hit triggers the curve. Useful for fills, breaks and irregular patterns. Audio mode introduces latency; allow DAW compensation and check timing.
+- **MIDI:** triggers the curve on routed MIDI notes for deliberate manual control.
+- Select a curve, adjust the timing to the kick tail and use Mix to control ducking depth. The optional low-band mode can spare upper bass harmonics.
+
+**Our test:** put Kickstart 2 on the bass group if both layers need to make room for the same kick. In sync mode try a quarter-note cycle at 126 BPM (~476 ms between kicks), adjusting the return curve by ear; for changing patterns route the kick to the external sidechain and switch to Audio mode. Compare with the stock Compressor at similar perceived level and ducking depth. Status: discussed, not confirmed purchased or tested.
+
+The version-specific Westend attribution comes from a later user observation, not proof of settings in the original tutorial. The manufacturer's site also features endorsements from David Guetta, Hardwell and Armin van Buuren; these are vendor-reported endorsements, not independently inspected project sessions.
 
 ### Snapback: adding new drum material rather than just reshaping it
 
