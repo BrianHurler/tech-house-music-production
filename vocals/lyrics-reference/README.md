@@ -8,6 +8,7 @@ Research snapshot: 2026-12-30. Purpose: learn how successful club records use hu
 - [word-bearing-tracks.csv](word-bearing-tracks.csv): 86 tracks with evidence of words or spoken lyrics at song-family level, with a lyric or corroborating source link.
 - [review-queue.csv](review-queue.csv): 11 likely and 3 unresolved word-bearing tracks.
 - [hook-study.md](hook-study.md): a focused listening/analysis framework and selected examples.
+- [Lyrical themes](lyrical-themes/README.md): nine category folders (62 supported tracks), with lyrical concepts, source links, emotional-payoff hypotheses and a separate thematic review queue.
 - [Spoken-word vocalist shortlist](../spoken-word-vocalists.md): people we can commission.
 
 ## Corpus design
