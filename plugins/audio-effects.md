@@ -20,6 +20,7 @@ All tools below have been discussed as part of the Ableton learning workflow. Un
 | Utility | Gain, phase/stereo and width management. | Gain-match processing, mono-check, manage bass layers. | [Westend](../artist-studies/westend.md): mono utility in his bass rack. |
 | LFO Tool (Xfer Records) | Third-party volume/filter modulation with editable LFO shapes. | Precision bass ducking shaped around the kick's duration. | [Westend](../artist-studies/westend.md): bass volume shaping. |
 | [Kickstart 2](https://www.kickstart-plugin.com/) (Cableguys / Nicky Romero) | Third-party volume-curve ducking with sync, MIDI or audio triggering and optional low-band-only ducking. | Make space for the kick by lowering bass or other layers with a predictable curve. | [Westend](../artist-studies/westend.md): Kickstart for sustained/FX channels; Kickstart 2 for sidechaining per later user observation, precise channel/settings unverified. |
+| [Duck 2](https://deviousmachines.com/product/duck2/) (Devious Machines) | Third-party volume shaping with editable envelopes, up to three independently shaped frequency bands and tempo/MIDI/audio/sidechain triggering. | Tight kick–bass separation, rhythmic gating and precise return of bass volume after a kick. | Evo/Zen World: user-reported usage December 30, 2026; exact tutorial, routing and settings unverified. |
 
 Stock Compressor is a practical alternative to dedicated ducking tools, but a detector-driven compressor is not identical to a fixed volume curve. Check trigger availability, groove timing, and what happens when the kick stops. See [sidechaining and mixing](../mixing-mastering/mixing.md).
 
@@ -47,6 +48,12 @@ Stock Compressor is a practical alternative to dedicated ducking tools, but a de
 **Our test:** put Kickstart 2 on the bass group if both layers need to make room for the same kick. In sync mode try a quarter-note cycle at 126 BPM (~476 ms between kicks), adjusting the return curve by ear; for changing patterns route the kick to the external sidechain and switch to Audio mode. Compare with the stock Compressor at similar perceived level and ducking depth. Status: discussed, not confirmed purchased or tested.
 
 The version-specific Westend attribution comes from a later user observation, not proof of settings in the original tutorial. The manufacturer's site also features endorsements from David Guetta, Hardwell and Armin van Buuren; these are vendor-reported endorsements, not independently inspected project sessions.
+
+### Duck 2: multiband volume shaping
+
+[Official product page](https://deviousmachines.com/product/duck2/) and [manual](https://deviousmachines.com/manuals/duck2/html/index.html) (checked December 30, 2026; $39.99 regular). Duck 2 lets us draw precise volume curves independently across up to three bands instead of relying on a conventional compressor's detector. Trigger from the actual kick sidechain, MIDI, input transients or tempo. Compare with Kickstart 2 rather than treating both as mandatory purchases.
+
+**Our test:** place Duck 2 on an original two-layer bass group, create room under the kick, and compare whole-band vs low-band ducking at matched perceived level. Watch the spectrum and waveform, but listen to the return of bass energy and the groove. Status: discussed; purchase/testing not confirmed.
 
 ### Thermal: controlled distortion and drum character
 
@@ -130,5 +137,12 @@ For a dramatic wet vocal, use an echo/reverb return or effect rack rather than s
 | Spectrum (Ableton) | FFT frequency-spectrum display. | Compare low-end balance, see harmonics and diagnose potential resonances. | None documented specifically. |
 | Tuner (Ableton) | Estimates pitch in sufficiently tonal audio. | Check synth note or pitched percussion; kick transients do not always have a stable pitch. | [Westend](../artist-studies/westend.md): bass rack. |
 | [SPAN](https://www.voxengo.com/product/span/) (Voxengo) | Third-party free spectrum analyzer. | Inspect kick/sub frequency content and broad mix balance. | [Westend](../artist-studies/westend.md): kick tuning inspection. |
+| [VISION 4X](https://www.pluginboutique.com/products/9301-VISION-4X) (Excite Audio) | Third-party real-time spectrogram, spectrum/bar graph, waveform and phase-correlation meter; developed with NOISIA. | Inspect frequency energy over time, pitch decay, harmonic structure, transient/tail length and stereo phase. | Evo/Zen World: identified from the supplied screenshot (December 30, 2026), showing the spectrogram above the waveform; exact audio source, mode and settings unverified. |
+
+### VISION 4X: seeing sound over time
+
+[Product overview and price](https://www.pluginboutique.com/products/9301-VISION-4X) ($49 sale / $89 regular, checked December 30, 2026). A spectrogram puts time on the horizontal axis and frequency on the vertical one; color intensity represents relative energy under the selected scale. A descending bright trail can represent a pitch sweep, while a sustained horizontal band can indicate a stable frequency. The waveform below measures instantaneous amplitude, not frequency. Unlike EQ, the analyzer does not change the signal.
+
+**Our test:** look at an original kick, then a bass, separately and together, with the analyzer on the corresponding tracks/group. Observe the kick's pitch and decay, the bass's harmonics and when the bass returns after ducking. Use the waveform to check tails and transient timing; confirm improvements by ear in the full groove. Try free [JadeSpectrogram2](https://github.com/JoergBitzer/JadeSpectrogram2) or [Visu](https://www.tritik.com/product/visu/) before purchasing; SPAN complements them with spectrum and correlation readings. Status: discussed, not confirmed purchased or tested.
 
 A spectrum display is evidence about frequency content, not a verdict on sound quality. Use ears, matched levels, and the full groove. Stock first; external purchases must solve a specific problem.

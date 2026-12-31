@@ -38,11 +38,14 @@ Living catalog started December 29, 2026. Includes native Ableton Live devices, 
 | Westend | Endless Smile (Dada Life / Tailored Noise) | Build-up/transition effect; user-reported usage, exact mode/track/settings pending verification |
 | Westend | Arturia Acid V | TB-303-style acid bass synthesis; user-reported usage, precise application pending verification |
 | Westend | LFO Tool / Kickstart (Kickstart 2 per later user observation) | Volume shaping and sidechain ducking on different channels |
+| Evo / Zen World | Serum 2 (Xfer Records) | User-reported usage (Dec 30, 2026); exact tutorial and settings unverified |
+| Evo / Zen World | Duck 2 (Devious Machines) | User-reported usage (Dec 30, 2026); exact routing/settings unverified |
+| Evo / Zen World | VISION 4X (Excite Audio) | Identified in user-supplied screenshot (Dec 30, 2026): spectrogram and waveform views; exact project/source and settings unverified |
 | Max Styler | SH-101 plugin + STING!64 | Synth and MIDI pattern generation; cutoff automation visible |
 | Max Styler | Ableton Compressor | External kick-sidechain routing |
 | Max Styler | UAD Dangerous EQ, Sonnox Oxford Inflator, Pultec EQ, UAD Precision Maximizer | His stated master chain |
 
-Evidence: [John Summit](../artist-studies/john-summit.md), [Westend](../artist-studies/westend.md), [Max Styler](../artist-studies/max-styler.md). Artist usage here means shown, described, or visible in a particular tutorial or screenshot previously discussed, not that the artist always uses that tool or endorses it. Exact SH-101 and Pultec variants and the Max Styler video URL remain unverified. No artist attribution is inferred solely from popularity.
+Evidence: [John Summit](../artist-studies/john-summit.md), [Westend](../artist-studies/westend.md), [Max Styler](../artist-studies/max-styler.md). Artist usage here means shown, described, or visible in a particular tutorial or screenshot previously discussed, not that the artist always uses that tool or endorses it. Exact SH-101 and Pultec variants and the Max Styler video URL remain unverified. Evo / Zen World observations are user-reported or screenshot-identified as noted above; no exact tutorial URL is known. No artist attribution is inferred solely from popularity.
 
 ## Learning and purchasing priorities
 
