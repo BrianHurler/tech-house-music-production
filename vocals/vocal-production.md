@@ -2,6 +2,8 @@
 
 ## Sources
 
+See also the [spoken-word vocalist shortlist](spoken-word-vocalists.md) and [chart-based lyric reference library](lyrics-reference/README.md).
+
 For dark or deep male spoken hooks: record an original phrase, hire a vocalist, use licensed sample libraries, or generate original speech with appropriate rights. Avoid extracting and releasing recognizable vocals from commercial recordings without permission. Free downloads are not necessarily cleared for release.
 
 Search Splice for: male spoken word, tech house vocals, deep male vocals, dark vocal hooks, underground vocal chants. Filter by pitch/BPM where relevant, but spoken delivery may not have a stable key. Check the content license and avoid implying a recognizable performer is featured.

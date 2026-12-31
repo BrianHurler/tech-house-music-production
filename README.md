@@ -20,7 +20,7 @@ A living knowledge base for learning electronic music production, DJing, and bui
 | Bass | [Bass sound design and troubleshooting](bass/sound-design.md) |
 | Ableton | [Workflow and stock device reference](ableton/workflow.md) |
 | Plugins and tools | [External plugin shopping ranking](plugins/priority-ranking.md), [Plugin reference and documented artist usage](plugins/README.md) |
-| Vocals | [Vocal sourcing and processing](vocals/vocal-production.md) |
+| Vocals | [Vocal sourcing and processing](vocals/vocal-production.md), [Spoken-word vocalists](vocals/spoken-word-vocalists.md), [2024–2026 vocal reference library](vocals/lyrics-reference/README.md) |
 | Mixing | [Mixing, sidechain and mastering](mixing-mastering/mixing.md) |
 | Arrangement | [Energy, transitions and arrangement](arrangement/energy-and-transitions.md) |
 | Artists | [Westend](artist-studies/westend.md), [John Summit](artist-studies/john-summit.md), [Max Styler](artist-studies/max-styler.md) |
