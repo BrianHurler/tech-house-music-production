@@ -13,6 +13,16 @@ Source: [Max Styler artist study](../artist-studies/max-styler.md) and [mixing n
 
 Styler describes working into this master chain and favoring the sound of his own resulting masters. This is an observed personal workflow, not a required professional chain. It also does not establish that he uses the same settings on every release.
 
+## The God Particle (Cradle / Jaycen Joshua)
+
+- **Category:** Third-party mix-bus and mastering processor (AU/VST3/AAX); user-reported Evo / Zen World usage, December 30, 2026. Exact tutorial, project and settings unverified. Status: discussed, not confirmed installed or purchased.
+- **Function:** Combines broad high/mid/low EQ, a macro-controlled character chain including multiband dynamics, and adaptive limiting for cohesive, punchy and louder mixes. Input and gain-reduction target indicators reflect Joshua's preferred workflow rather than universal standards.
+- **Routing:** Start on the Master channel of a balanced original mix. Check input level, audition the Amount control and limiter, and compare against bypass at matched perceived loudness. Listen for loss of kick punch, excessive bass compression, brightness or distortion. It can also process drum or synth groups, but the full-mix meter targets are less applicable there.
+- **Learning comparison:** Try stock EQ Eight, Glue Compressor, Multiband Dynamics and Limiter (and gentle Saturator if useful) to understand the separate processes. MYR ZENITH is a free all-in-one alternative to audition, not an exact emulation; see the [shopping ranking](priority-ranking.md) for additional free alternatives.
+- **Price/compatibility:** $119, 14-day trial, checked December 30, 2026; manufacturer lists Ableton Live 12+, macOS 10.14+, Intel Core i5 or Apple Silicon M1+, and Cradle Hub authentication. Confirm current requirements before installing.
+
+Sources: [Cradle product page](https://cradle.app/products/the-god-particle), [GUI overview](https://support.cradle.app/hc/en-us/articles/4411750433044-GUI-Overview), [routing and usage guide](https://support.cradle.app/hc/en-us/articles/6423895706004-How-do-I-use-The-God-Particle). Artist attribution is from our observation log, not independently verified by these product sources.
+
 ## Other discussed tools
 
 - **Limiter (Ableton):** controls peaks and sets an output ceiling. Learn to hear gain-reduction artifacts and compare against a bypass at matched loudness.

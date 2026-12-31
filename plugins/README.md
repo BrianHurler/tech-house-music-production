@@ -41,6 +41,7 @@ Living catalog started December 29, 2026. Includes native Ableton Live devices, 
 | Evo / Zen World | Serum 2 (Xfer Records) | User-reported usage (Dec 30, 2026); exact tutorial and settings unverified |
 | Evo / Zen World | Duck 2 (Devious Machines) | User-reported usage (Dec 30, 2026); exact routing/settings unverified |
 | Evo / Zen World | VISION 4X (Excite Audio) | Identified in user-supplied screenshot (Dec 30, 2026): spectrogram and waveform views; exact project/source and settings unverified |
+| Evo / Zen World | The God Particle (Cradle) | All-in-one mix-bus/mastering processor; user-reported usage (Dec 30, 2026), exact session and settings unverified |
 | Max Styler | SH-101 plugin + STING!64 | Synth and MIDI pattern generation; cutoff automation visible |
 | Max Styler | Ableton Compressor | External kick-sidechain routing |
 | Max Styler | UAD Dangerous EQ, Sonnox Oxford Inflator, Pultec EQ, UAD Precision Maximizer | His stated master chain |
