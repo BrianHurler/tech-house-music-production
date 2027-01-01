@@ -14,7 +14,7 @@ A living knowledge base for learning electronic music production, DJing, and bui
 
 | Topic | Notes |
 |---|---|
-| Learning roadmap | [Practice plan](learning/practice-plan.md) |
+| Learning roadmap | [Practice plan](learning/practice-plan.md), [Serum bass mastery curriculum](learning/serum-bass-mastery/README.md) |
 | Foundations | [Frequency, pitch, envelopes and transients](fundamentals/audio-and-synthesis.md) |
 | Drums | [Kick selection and tuning](drums/kicks.md), [Claps, snares and percussion](drums/percussion.md) |
 | Bass | [Bass sound design and troubleshooting](bass/sound-design.md) |
@@ -23,7 +23,7 @@ A living knowledge base for learning electronic music production, DJing, and bui
 | Vocals | [Vocal sourcing and processing](vocals/vocal-production.md), [Spoken-word vocalists](vocals/spoken-word-vocalists.md), [2024–2026 vocal reference library](vocals/lyrics-reference/README.md) |
 | Mixing | [Mixing, sidechain and mastering](mixing-mastering/mixing.md) |
 | Arrangement | [Energy, transitions and arrangement](arrangement/energy-and-transitions.md) |
-| Artists | [Westend](artist-studies/westend.md), [John Summit](artist-studies/john-summit.md), [Max Styler](artist-studies/max-styler.md) |
+| Artists | [Westend](artist-studies/westend.md), [John Summit](artist-studies/john-summit.md), [Max Styler](artist-studies/max-styler.md), [Mau P](artist-studies/mau-p.md) |
 | Resources | [Project files, tutorials, packs and tools](resources/learning-resources.md) |
 | DJing | [Equipment, preparation and mixing](djing/fundamentals.md) |
 | Artist development | [Creative identity, distribution and promotion](artist-development/strategy.md) |
