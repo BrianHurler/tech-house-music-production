@@ -33,3 +33,7 @@ The low cut's precise frequency was not provided: a previously discussed 20–30
 Stock Ableton experiments: EQ Eight, Saturator, another EQ Eight, and Limiter can serve comparable broad roles; they are not identical emulations. Avoid automatic low cuts that remove useful fundamental, or stacking loudness processors without listening and checking peaks. Monitor gain reduction, headroom, artifacts and translation; compare against a reference at matched loudness. Mix into a master chain only if you understand and maintain controlled levels.
 
 A pre-master bounce is a stereo export intended for mastering, usually without unnecessary final limiting if requested by the mastering engineer. A finished master is intended for distribution. Ask about format and headroom specifications rather than assuming a fixed target.
+
+## Engineer reference directory
+
+See the [ranked mixing and mastering engineer watchlist](engineers.md) for relevant release credits, learning sources, and future hiring candidates.
