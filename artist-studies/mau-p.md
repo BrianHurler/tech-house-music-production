@@ -28,6 +28,10 @@ In the Beatportal interview he explicitly attributes his synth selection and hoo
 
 A user-supplied screenshot from the [2019 SLAM! Studio Challenge](https://www.youtube.com/watch?v=tSDgLGKXcQo) visibly identifies Synapse Audio DUNE 2 in Ableton, showing the factory patch label “Air Race KS” and a trance lead description. This records a historical Maurice West sound-selection example, not proof that he uses DUNE 2 or DUNE 3 in current Mau P productions. The current patch-compatible successor, [DUNE 3](https://www.synapse-audio.com/dune3.html), is cataloged in our [instrument reference](../plugins/instruments-midi.md) and [shopping ranking](../plugins/priority-ranking.md).
 
+## Observed plugin — u-he Diva (January 1, 2027)
+
+A user-supplied screenshot from the historical [SLAM! Studio Challenge](https://www.youtube.com/watch?v=tSDgLGKXcQo) shows Diva 1.4.3 in Ableton with Triple VCO and VCF Ladder modules visible. The subtitle describes looking through Diva's bass presets, documenting sound-selection workflow rather than a completed patch or current Mau P practice. Exact preset and final usage are not established. [Diva](https://u-he.com/products/diva/) is included in our [instrument reference](../plugins/instruments-midi.md) and [shopping ranking](../plugins/priority-ranking.md).
+
 ## Takeaways — our interpretation and experiments
 
 - Long-term skill accumulation outweighs immediately finding the perfect plugin: his public breakthrough followed roughly a decade of music-making practice.
