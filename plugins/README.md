@@ -42,11 +42,12 @@ Living catalog started December 29, 2026. Includes native Ableton Live devices, 
 | Evo / Zen World | Duck 2 (Devious Machines) | User-reported usage (Dec 30, 2026); exact routing/settings unverified |
 | Evo / Zen World | VISION 4X (Excite Audio) | Identified in user-supplied screenshot (Dec 30, 2026): spectrogram and waveform views; exact project/source and settings unverified |
 | Evo / Zen World | The God Particle (Cradle) | All-in-one mix-bus/mastering processor; user-reported usage (Dec 30, 2026), exact session and settings unverified |
+| Mau P (as Maurice West) | Synapse Audio DUNE 2 | Screenshot from [2019 SLAM! Studio Challenge](https://www.youtube.com/watch?v=tSDgLGKXcQo) shows a trance lead preset in the synth; current use and DUNE 3 usage unverified |
 | Max Styler | SH-101 plugin + STING!64 | Synth and MIDI pattern generation; cutoff automation visible |
 | Max Styler | Ableton Compressor | External kick-sidechain routing |
 | Max Styler | UAD Dangerous EQ, Sonnox Oxford Inflator, Pultec EQ, UAD Precision Maximizer | His stated master chain |
 
-Evidence: [John Summit](../artist-studies/john-summit.md), [Westend](../artist-studies/westend.md), [Max Styler](../artist-studies/max-styler.md). Artist usage here means shown, described, or visible in a particular tutorial or screenshot previously discussed, not that the artist always uses that tool or endorses it. Exact SH-101 and Pultec variants and the Max Styler video URL remain unverified. Evo / Zen World observations are user-reported or screenshot-identified as noted above; no exact tutorial URL is known. No artist attribution is inferred solely from popularity.
+Evidence: [John Summit](../artist-studies/john-summit.md), [Westend](../artist-studies/westend.md), [Max Styler](../artist-studies/max-styler.md), [Mau P](../artist-studies/mau-p.md). Artist usage here means shown, described, or visible in a particular tutorial or screenshot previously discussed, not that the artist always uses that tool or endorses it. Exact SH-101 and Pultec variants and the Max Styler video URL remain unverified. Evo / Zen World observations are user-reported or screenshot-identified as noted above; no exact tutorial URL is known. No artist attribution is inferred solely from popularity.
 
 ## Learning and purchasing priorities
 

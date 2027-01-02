@@ -24,6 +24,10 @@ In the Beatportal interview he explicitly attributes his synth selection and hoo
 5. [SXSW 2026 interview excerpt](https://www.dailymotion.com/video/xa22az6). Around 5:30–6:25 describes his early GarageBand EPs and peer feedback.
 6. [We Rave You: 2026 project breakdown](https://weraveyou.com/2026/09/mau-p-ghost-producer-claims-just-a-little-bit-more-breakdown/). Secondary report with the artist's video embedded. Describes use of a 303-style emulation for bass and Ableton Roar in the processing. Treat as evidence about that session only, not proof of universal workflow.
 
+## Observed plugin — DUNE 2 (January 1, 2027)
+
+A user-supplied screenshot from the [2019 SLAM! Studio Challenge](https://www.youtube.com/watch?v=tSDgLGKXcQo) visibly identifies Synapse Audio DUNE 2 in Ableton, showing the factory patch label “Air Race KS” and a trance lead description. This records a historical Maurice West sound-selection example, not proof that he uses DUNE 2 or DUNE 3 in current Mau P productions. The current patch-compatible successor, [DUNE 3](https://www.synapse-audio.com/dune3.html), is cataloged in our [instrument reference](../plugins/instruments-midi.md) and [shopping ranking](../plugins/priority-ranking.md).
+
 ## Takeaways — our interpretation and experiments
 
 - Long-term skill accumulation outweighs immediately finding the perfect plugin: his public breakthrough followed roughly a decade of music-making practice.
